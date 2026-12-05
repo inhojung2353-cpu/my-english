@@ -590,13 +590,10 @@ function renderSpeaking(dayNo) {
   });
 }
 
-function speakItem(x, i) {
+// 문장 하나의 분석 내용: 단어 · 동사 변화 · 문장 구조 · 문법 포인트 (스피킹과 Dialog 문장 분석이 같이 써요)
+function grammarBody(x) {
   const words = x.words || [], verbs = x.verbs || [], grammar = x.grammar || [], parts = x.parts || [];
   return `
-    <div class="card spk" data-i="${i}">
-      <div class="spk-ko" role="button" tabindex="0" aria-expanded="false"><span class="sent-no">${i + 1}</span><span class="grow">${esc(x.ko)}</span><span class="spk-arrow">›</span></div>
-      <div class="spk-body">
-        <div class="row-between spk-en"><div class="en grow">${esc(x.en)}</div>${speakBtn(x.en)}</div>
         ${words.length ? `
           <div class="spk-label">📖 단어 · 표현</div>
           <ul class="spk-words">${words.map(([w, m]) => `<li><b>${esc(w)}</b><span>${esc(m)}</span></li>`).join('')}</ul>` : ''}
@@ -612,9 +609,50 @@ function speakItem(x, i) {
           ${x.literal ? `<div class="spk-literal"><b>직역</b> ${esc(x.literal)}</div>` : ''}` : ''}
         ${grammar.length ? `
           <div class="spk-label">✏️ 문법 포인트</div>
-          <div class="spk-grammar">${grammar.map(g => `<div class="spk-g"><b>${esc(g.t)}</b><p>${esc(g.d)}</p></div>`).join('')}</div>` : ''}
+          <div class="spk-grammar">${grammar.map(g => `<div class="spk-g"><b>${esc(g.t)}</b><p>${esc(g.d)}</p></div>`).join('')}</div>` : ''}`;
+}
+
+function speakItem(x, i) {
+  return `
+    <div class="card spk" data-i="${i}">
+      <div class="spk-ko" role="button" tabindex="0" aria-expanded="false"><span class="sent-no">${i + 1}</span><span class="grow">${esc(x.ko)}</span><span class="spk-arrow">›</span></div>
+      <div class="spk-body">
+        <div class="row-between spk-en"><div class="en grow">${esc(x.en)}</div>${speakBtn(x.en)}</div>
+        ${grammarBody(x)}
       </div>
     </div>`;
+}
+
+// Dialog 문장 분석: 영어 문장을 누르면 해석 + 구조 + 문법
+function analysisItem(x, i) {
+  return `
+    <div class="card spk anal" data-i="${i}">
+      <div class="spk-ko" role="button" tabindex="0" aria-expanded="false"><span class="sent-no">${i + 1}</span><span class="grow anal-en">${esc(x.en)}</span><span class="spk-arrow">›</span></div>
+      <div class="spk-body">
+        <div class="row-between spk-en"><div class="grow anal-ko">${esc(x.ko)}</div>${speakBtn(x.en)}</div>
+        ${grammarBody(x)}
+      </div>
+    </div>`;
+}
+
+// 펼치기/접기 (스피킹 Day · Dialog 문장 분석 공통)
+function bindFold(list, allBtn) {
+  const toggle = (card, on) => { card.classList.toggle('open', on); card.querySelector('.spk-ko').setAttribute('aria-expanded', String(card.classList.contains('open'))); };
+  list.addEventListener('click', e => {
+    if (e.target.closest('.speak')) return;
+    const head = e.target.closest('.spk-ko'); if (!head) return;
+    toggle(head.closest('.spk'));
+  });
+  list.addEventListener('keydown', e => {
+    const head = e.target.closest('.spk-ko');
+    if (head && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); toggle(head.closest('.spk')); }
+  });
+  allBtn?.addEventListener('click', e => {
+    const cards = $$('.spk', list);
+    const open = !cards.every(c => c.classList.contains('open'));
+    cards.forEach(c => toggle(c, open));
+    e.currentTarget.textContent = open ? '모두 접기' : '모두 펼치기';
+  });
 }
 
 function renderSpeakDay(days, dayNo) {
@@ -632,28 +670,13 @@ function renderSpeakDay(days, dayNo) {
       ${prev ? `<a class="card" href="#speaking/${prev.day}"><span class="muted small">‹ 이전</span><b>Day ${prev.day}</b></a>` : '<span></span>'}
       ${next ? `<a class="card right" href="#speaking/${next.day}"><span class="muted small">다음 ›</span><b>Day ${next.day}</b></a>` : '<span></span>'}
     </div>`;
-  const toggle = (card, on) => { card.classList.toggle('open', on); card.querySelector('.spk-ko').setAttribute('aria-expanded', String(card.classList.contains('open'))); };
-  $('#spk-list').addEventListener('click', e => {
-    if (e.target.closest('.speak')) return;
-    const head = e.target.closest('.spk-ko'); if (!head) return;
-    toggle(head.closest('.spk'));
-  });
-  $('#spk-list').addEventListener('keydown', e => {
-    const head = e.target.closest('.spk-ko');
-    if (head && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); toggle(head.closest('.spk')); }
-  });
   $('.spk-top-btns .spk-check').addEventListener('click', e => {
     const btn = e.currentTarget;
     const on = toggleSpeakDone(d.day);
     btn.classList.toggle('on', on); btn.setAttribute('aria-pressed', String(on));
     toast(on ? `Day ${d.day}를 외웠어요! 홈에서 복습할 수 있어요` : `Day ${d.day} 체크를 풀었어요`);
   });
-  $('#spk-all').addEventListener('click', e => {
-    const cards = $$('#spk-list .spk');
-    const open = !cards.every(c => c.classList.contains('open'));
-    cards.forEach(c => toggle(c, open));
-    e.target.textContent = open ? '모두 접기' : '모두 펼치기';
-  });
+  bindFold($('#spk-list'), $('#spk-all'));
 }
 
 // Dialog 본문에서 표현 강조
@@ -837,6 +860,10 @@ function renderDialog(id) {
       <div class="card">${d.extras.map(x => `
         <div class="extra"><div class="row-between"><div class="grow"><div class="en">${highlight(x.en, marks)}</div>${x.ko ? `<div class="ko">${esc(x.ko)}</div>` : ''}</div>${speakBtn(x.en)}</div></div>`).join('')}</div>` : ''}
 
+    ${(d.analysis || []).length ? `
+      <div class="section-title row-between"><span>🔍 문장별 문법 분석 <small>문장을 누르면 펼쳐져요</small></span><button class="chip" id="anal-all">모두 펼치기</button></div>
+      <div id="anal-list">${d.analysis.map(analysisItem).join('')}</div>` : ''}
+
     ${(d.notes || []).length ? `
       <div class="section-title">📐 문법 노트</div>
       <div class="card vlist">${d.notes.map(n => `
@@ -881,6 +908,7 @@ function renderDialog(id) {
     const m = e.target.closest('.dlg-line.masked, .dlg-line.peek');
     if (m && !e.target.closest('[data-speak]')) { m.classList.toggle('masked'); m.classList.toggle('peek'); }
   });
+  if ($('#anal-list')) bindFold($('#anal-list'), $('#anal-all'));
   // 생각해 볼 질문: 예시 답 펼치기
   $('#dq-list')?.addEventListener('click', e => {
     const btn = e.target.closest('.qa-toggle'); if (!btn) return;

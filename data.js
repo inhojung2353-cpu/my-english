@@ -15248,6 +15248,803 @@ window.CONTENT = {
           "answerKo": "긴장되면서도 신이 났어요."
         }
       ]
+    },
+    {
+      "id": "day43",
+      "day": 43,
+      "key": "start my day by ~ing",
+      "keyMeaning": "~하는 것으로 하루를 시작하다",
+      "title": "데이터 분석 업무 하루",
+      "situation": "혼잣말 · 일기 — 고객 문의 데이터를 분석한 하루",
+      "date": "2026-12-05",
+      "lines": [
+        {
+          "speaker": "Me",
+          "en": "Today, I started my day by reviewing customer inquiry data.",
+          "ko": "오늘은 고객 문의 데이터를 검토하는 것으로 하루를 시작했다."
+        },
+        {
+          "speaker": "Me",
+          "en": "In the morning, I reviewed several customer inquiries and categorized the main issues.",
+          "ko": "오전에는 고객 문의 몇 건을 검토하고 주요 이슈를 분류했다."
+        },
+        {
+          "speaker": "Me",
+          "en": "Through data analysis, I discovered recurring issues and organized the related information.",
+          "ko": "데이터 분석을 통해 반복되는 이슈를 발견하고 관련 정보를 정리했다."
+        },
+        {
+          "speaker": "Me",
+          "en": "I shared updates on our ongoing work with my coworkers and discussed our progress.",
+          "ko": "진행 중인 업무에 대한 업데이트를 동료들과 공유하고 진행 상황을 논의했다."
+        },
+        {
+          "speaker": "Me",
+          "en": "I closely analyzed the data to find insights that could help improve the customer experience.",
+          "ko": "고객 경험을 개선하는 데 도움이 될 만한 인사이트를 찾기 위해 데이터를 면밀히 분석했다."
+        },
+        {
+          "speaker": "Me",
+          "en": "In the afternoon, I organized the metrics needed for the report and validated the numbers.",
+          "ko": "오후에는 보고서에 필요한 지표들을 정리하고 수치를 검증했다."
+        },
+        {
+          "speaker": "Me",
+          "en": "I found some unexpected results, so I spent some time figuring out what caused them.",
+          "ko": "예상치 못한 결과가 몇 가지 나와서, 그 원인이 무엇인지 알아내는 데 시간을 좀 썼다."
+        },
+        {
+          "speaker": "Me",
+          "en": "During the analysis, I gained a new perspective and thought about how I could use these findings in the future.",
+          "ko": "분석하는 동안 새로운 관점을 얻었고, 이 결과들을 앞으로 어떻게 활용할 수 있을지 생각해 보았다."
+        },
+        {
+          "speaker": "Me",
+          "en": "At the end of the day, I reviewed the remaining tasks and planned what to work on tomorrow.",
+          "ko": "하루를 마무리하며 남은 업무를 검토하고 내일 무엇을 할지 계획했다."
+        }
+      ],
+      "expressions": [
+        {
+          "phrase": "start one's day by ~ing",
+          "meaning": "~하는 것으로 하루를 시작하다 (핵심)"
+        },
+        {
+          "phrase": "customer inquiry",
+          "meaning": "고객 문의"
+        },
+        {
+          "phrase": "categorize",
+          "meaning": "분류하다"
+        },
+        {
+          "phrase": "recurring issue",
+          "meaning": "반복되는 문제"
+        },
+        {
+          "phrase": "share updates on ~",
+          "meaning": "~에 대한 진행 상황을 공유하다"
+        },
+        {
+          "phrase": "ongoing",
+          "meaning": "진행 중인"
+        },
+        {
+          "phrase": "validate the numbers",
+          "meaning": "수치를 검증하다"
+        },
+        {
+          "phrase": "figure out what caused ~",
+          "meaning": "~의 원인을 알아내다"
+        },
+        {
+          "phrase": "gain a new perspective",
+          "meaning": "새로운 관점을 얻다"
+        },
+        {
+          "phrase": "remaining tasks",
+          "meaning": "남은 업무"
+        }
+      ],
+      "marks": [
+        "started my day by",
+        "customer inquiry",
+        "customer inquiries",
+        "categorized",
+        "recurring issues",
+        "shared updates on",
+        "ongoing",
+        "validated the numbers",
+        "figuring out what caused",
+        "gained a new perspective",
+        "remaining tasks"
+      ],
+      "analysis": [
+        {
+          "en": "Today, I started my day by reviewing customer inquiry data.",
+          "ko": "오늘은 고객 문의 데이터를 검토하는 것으로 하루를 시작했다.",
+          "verbs": [
+            {
+              "v": "start",
+              "past": "started",
+              "present": "start / starts",
+              "pp": "started"
+            },
+            {
+              "v": "review",
+              "past": "reviewed",
+              "present": "review / reviews",
+              "pp": "reviewed"
+            }
+          ],
+          "form": "3형식 · S + V + O",
+          "parts": [
+            [
+              "Today",
+              "M",
+              "수식어 · 부사"
+            ],
+            [
+              "I",
+              "S",
+              "주어"
+            ],
+            [
+              "started",
+              "V",
+              "동사 · 과거"
+            ],
+            [
+              "my day",
+              "O",
+              "목적어"
+            ],
+            [
+              "by reviewing customer inquiry data",
+              "M",
+              "수식어 · by + 동명사"
+            ]
+          ],
+          "literal": "오늘 / 나는 / 시작했다 / 나의 하루를 / 고객 문의 데이터를 검토함으로써",
+          "grammar": [
+            {
+              "t": "by + 동명사 = ~함으로써 (방법·수단)",
+              "d": "by 뒤에 동사를 쓰려면 동명사(V-ing)로 바꿔요. start my day by reviewing ~ = '~을 검토하는 것으로 하루를 시작하다'. 전치사 뒤 동사는 항상 V-ing!"
+            },
+            {
+              "t": "동명사도 목적어를 가져요",
+              "d": "reviewing(동명사) + customer inquiry data(목적어) → '고객 문의 데이터를 검토하는 것'."
+            },
+            {
+              "t": "명사 + 명사 + 명사",
+              "d": "customer inquiry data는 마지막 data가 핵심. 뒤에서부터 '데이터 ← 문의 ← 고객' 순으로 묶어 '고객 문의 데이터'로 해석해요."
+            }
+          ]
+        },
+        {
+          "en": "In the morning, I reviewed several customer inquiries and categorized the main issues.",
+          "ko": "오전에는 고객 문의 몇 건을 검토하고 주요 이슈를 분류했다.",
+          "verbs": [
+            {
+              "v": "review",
+              "past": "reviewed",
+              "present": "review / reviews",
+              "pp": "reviewed"
+            },
+            {
+              "v": "categorize",
+              "past": "categorized",
+              "present": "categorize / categorizes",
+              "pp": "categorized"
+            }
+          ],
+          "form": "3형식 · S + V + O (and로 동사 2개 연결)",
+          "parts": [
+            [
+              "In the morning",
+              "M",
+              "수식어 · 전치사구"
+            ],
+            [
+              "I",
+              "S",
+              "주어"
+            ],
+            [
+              "reviewed",
+              "V",
+              "동사 1 · 과거"
+            ],
+            [
+              "several customer inquiries",
+              "O",
+              "목적어 1"
+            ],
+            [
+              "and categorized",
+              "V",
+              "동사 2 · 과거"
+            ],
+            [
+              "the main issues",
+              "O",
+              "목적어 2"
+            ]
+          ],
+          "literal": "오전에 / 나는 / 검토했다 / 몇 건의 고객 문의를 / 그리고 분류했다 / 주요 이슈들을",
+          "grammar": [
+            {
+              "t": "등위접속사 and – 동사 병렬",
+              "d": "주어 I 하나가 reviewed와 categorized 두 동사를 함께 가져요. and로 이어진 동사는 시제를 맞춰요 (reviewed – categorized 모두 과거)."
+            },
+            {
+              "t": "several + 복수 명사",
+              "d": "several(몇몇의) 뒤에는 복수형: several inquiries. inquiry → inquiries (자음 + y → ies)."
+            },
+            {
+              "t": "하루의 때 + in",
+              "d": "in the morning / in the afternoon / in the evening. 단, 밤은 at night."
+            }
+          ]
+        },
+        {
+          "en": "Through data analysis, I discovered recurring issues and organized the related information.",
+          "ko": "데이터 분석을 통해 반복되는 이슈를 발견하고 관련 정보를 정리했다.",
+          "verbs": [
+            {
+              "v": "discover",
+              "past": "discovered",
+              "present": "discover / discovers",
+              "pp": "discovered"
+            },
+            {
+              "v": "organize",
+              "past": "organized",
+              "present": "organize / organizes",
+              "pp": "organized"
+            }
+          ],
+          "form": "3형식 · S + V + O (and로 동사 2개 연결)",
+          "parts": [
+            [
+              "Through data analysis",
+              "M",
+              "수식어 · 전치사구(수단)"
+            ],
+            [
+              "I",
+              "S",
+              "주어"
+            ],
+            [
+              "discovered",
+              "V",
+              "동사 1 · 과거"
+            ],
+            [
+              "recurring issues",
+              "O",
+              "목적어 1"
+            ],
+            [
+              "and organized",
+              "V",
+              "동사 2 · 과거"
+            ],
+            [
+              "the related information",
+              "O",
+              "목적어 2"
+            ]
+          ],
+          "literal": "데이터 분석을 통해 / 나는 / 발견했다 / 반복되는 이슈들을 / 그리고 정리했다 / 관련된 정보를",
+          "grammar": [
+            {
+              "t": "현재분사 recurring = '~하는' (능동)",
+              "d": "recurring이 issues 앞에서 형용사처럼 꾸며요. 이슈가 '반복되고 있는' 능동·진행의 느낌이라 현재분사(V-ing) → '반복되는 이슈'."
+            },
+            {
+              "t": "과거분사 related = '~된' (수동)",
+              "d": "related는 relate의 과거분사로 information을 꾸며요. 정보가 '관련지어진' 수동의 느낌 → '관련된 정보'. 분사 하나가 명사를 꾸밀 때는 명사 앞에 와요."
+            },
+            {
+              "t": "information은 셀 수 없는 명사",
+              "d": "informations ✗. 개수를 말할 때는 a piece of information. through = '~을 통해(서)'"
+            }
+          ]
+        },
+        {
+          "en": "I shared updates on our ongoing work with my coworkers and discussed our progress.",
+          "ko": "진행 중인 업무에 대한 업데이트를 동료들과 공유하고 진행 상황을 논의했다.",
+          "verbs": [
+            {
+              "v": "share",
+              "past": "shared",
+              "present": "share / shares",
+              "pp": "shared"
+            },
+            {
+              "v": "discuss",
+              "past": "discussed",
+              "present": "discuss / discusses",
+              "pp": "discussed"
+            }
+          ],
+          "form": "3형식 · S + V + O (and로 동사 2개 연결)",
+          "parts": [
+            [
+              "I",
+              "S",
+              "주어"
+            ],
+            [
+              "shared",
+              "V",
+              "동사 1 · 과거"
+            ],
+            [
+              "updates on our ongoing work",
+              "O",
+              "목적어 1 · 명사 + 전치사구"
+            ],
+            [
+              "with my coworkers",
+              "M",
+              "수식어 · 전치사구"
+            ],
+            [
+              "and discussed",
+              "V",
+              "동사 2 · 과거"
+            ],
+            [
+              "our progress",
+              "O",
+              "목적어 2"
+            ]
+          ],
+          "literal": "나는 / 공유했다 / 우리의 진행 중인 업무에 대한 업데이트를 / 동료들과 / 그리고 논의했다 / 우리의 진행 상황을",
+          "grammar": [
+            {
+              "t": "share A with B",
+              "d": "'A를 B와 공유하다'. 목적어(updates ~) 뒤에 with + 사람이 와요."
+            },
+            {
+              "t": "updates on ~ = ~에 대한 업데이트",
+              "d": "전치사 on이 '주제(~에 관한)'를 나타내요. on our ongoing work가 updates를 뒤에서 꾸며요. ongoing은 '진행 중인' 형용사."
+            },
+            {
+              "t": "discuss는 타동사",
+              "d": "discuss our progress ✓ / discuss about our progress ✗. progress(진행, 진전)는 셀 수 없는 명사라 a progress ✗."
+            }
+          ]
+        },
+        {
+          "en": "I closely analyzed the data to find insights that could help improve the customer experience.",
+          "ko": "고객 경험을 개선하는 데 도움이 될 만한 인사이트를 찾기 위해 데이터를 면밀히 분석했다.",
+          "verbs": [
+            {
+              "v": "analyze",
+              "past": "analyzed",
+              "present": "analyze / analyzes",
+              "pp": "analyzed"
+            },
+            {
+              "v": "find",
+              "past": "found",
+              "present": "find / finds",
+              "pp": "found"
+            },
+            {
+              "v": "help",
+              "past": "helped",
+              "present": "help / helps",
+              "pp": "helped"
+            },
+            {
+              "v": "improve",
+              "past": "improved",
+              "present": "improve / improves",
+              "pp": "improved"
+            }
+          ],
+          "form": "3형식 · S + V + O",
+          "parts": [
+            [
+              "I",
+              "S",
+              "주어"
+            ],
+            [
+              "closely",
+              "M",
+              "수식어 · 부사"
+            ],
+            [
+              "analyzed",
+              "V",
+              "동사 · 과거"
+            ],
+            [
+              "the data",
+              "O",
+              "목적어"
+            ],
+            [
+              "to find insights",
+              "M",
+              "수식어 · to부정사(부사적 용법: 목적)"
+            ],
+            [
+              "that could help improve the customer experience",
+              "M",
+              "수식어 · 관계대명사절 (insights 수식)"
+            ]
+          ],
+          "literal": "나는 / 면밀히 / 분석했다 / 그 데이터를 / 인사이트를 찾기 위해 / (그 인사이트는) 고객 경험을 개선하는 데 도움이 될 수 있는",
+          "grammar": [
+            {
+              "t": "to부정사 – 부사적 용법 (목적)",
+              "d": "to find insights는 '왜 분석했는지'를 나타내요 → '~하기 위해'. 명사를 꾸미거나 목적어가 아니라 동사를 꾸미는 부사 역할이에요. (in order to find와 같은 뜻)"
+            },
+            {
+              "t": "주격 관계대명사 that",
+              "d": "that could help ~ 가 앞의 명사 insights를 꾸며요. that이 관계절 안에서 주어(could help의 주어) 역할 → '~할 수 있는 인사이트'. that 대신 which도 가능하고, 주격이라 생략할 수 없어요."
+            },
+            {
+              "t": "help + 동사원형",
+              "d": "help (to) improve: help 뒤에는 to를 생략하고 동사원형을 바로 쓸 수 있어요. '개선하는 것을 돕다' → '개선하는 데 도움이 되다'."
+            },
+            {
+              "t": "closely = 면밀히",
+              "d": "close(가까운/가까이) ≠ closely(자세히, 면밀히). analyze closely = 꼼꼼하게 분석하다"
+            }
+          ]
+        },
+        {
+          "en": "In the afternoon, I organized the metrics needed for the report and validated the numbers.",
+          "ko": "오후에는 보고서에 필요한 지표들을 정리하고 수치를 검증했다.",
+          "verbs": [
+            {
+              "v": "organize",
+              "past": "organized",
+              "present": "organize / organizes",
+              "pp": "organized"
+            },
+            {
+              "v": "need",
+              "past": "needed",
+              "present": "need / needs",
+              "pp": "needed"
+            },
+            {
+              "v": "validate",
+              "past": "validated",
+              "present": "validate / validates",
+              "pp": "validated"
+            }
+          ],
+          "form": "3형식 · S + V + O (and로 동사 2개 연결)",
+          "parts": [
+            [
+              "In the afternoon",
+              "M",
+              "수식어 · 전치사구"
+            ],
+            [
+              "I",
+              "S",
+              "주어"
+            ],
+            [
+              "organized",
+              "V",
+              "동사 1 · 과거"
+            ],
+            [
+              "the metrics needed for the report",
+              "O",
+              "목적어 1 · 명사 + 과거분사구"
+            ],
+            [
+              "and validated",
+              "V",
+              "동사 2 · 과거"
+            ],
+            [
+              "the numbers",
+              "O",
+              "목적어 2"
+            ]
+          ],
+          "literal": "오후에 / 나는 / 정리했다 / 보고서를 위해 필요한 지표들을 / 그리고 검증했다 / 그 수치들을",
+          "grammar": [
+            {
+              "t": "과거분사구의 뒤 수식",
+              "d": "needed for the report가 the metrics를 뒤에서 꾸며요. 지표가 '필요로 되는' 수동의 의미라 과거분사. = the metrics (that were) needed for the report에서 '관계대명사 + be동사'가 생략된 형태예요."
+            },
+            {
+              "t": "분사가 명사를 꾸미는 위치",
+              "d": "분사 한 단어면 명사 앞 (the related information), 뒤에 다른 말이 붙어 길어지면 명사 뒤 (the metrics needed for the report)."
+            },
+            {
+              "t": "metric / validate",
+              "d": "metric = (측정) 지표, 보통 복수 metrics. validate = (맞는지) 검증하다 → validate the numbers = 수치를 검증하다"
+            }
+          ]
+        },
+        {
+          "en": "I found some unexpected results, so I spent some time figuring out what caused them.",
+          "ko": "예상치 못한 결과가 몇 가지 나와서, 그 원인이 무엇인지 알아내는 데 시간을 좀 썼다.",
+          "verbs": [
+            {
+              "v": "find",
+              "past": "found",
+              "present": "find / finds",
+              "pp": "found"
+            },
+            {
+              "v": "spend",
+              "past": "spent",
+              "present": "spend / spends",
+              "pp": "spent"
+            },
+            {
+              "v": "figure out",
+              "past": "figured out",
+              "present": "figure out / figures out",
+              "pp": "figured out"
+            },
+            {
+              "v": "cause",
+              "past": "caused",
+              "present": "cause / causes",
+              "pp": "caused"
+            }
+          ],
+          "form": "3형식 + 3형식 · so로 연결된 두 문장",
+          "parts": [
+            [
+              "I",
+              "S",
+              "주어 1"
+            ],
+            [
+              "found",
+              "V",
+              "동사 1 · 과거"
+            ],
+            [
+              "some unexpected results",
+              "O",
+              "목적어 1"
+            ],
+            [
+              "so",
+              "M",
+              "접속사 · 결과(그래서)"
+            ],
+            [
+              "I",
+              "S",
+              "주어 2"
+            ],
+            [
+              "spent",
+              "V",
+              "동사 2 · 과거"
+            ],
+            [
+              "some time",
+              "O",
+              "목적어 2"
+            ],
+            [
+              "figuring out what caused them",
+              "M",
+              "수식어 · V-ing (~하는 데)"
+            ]
+          ],
+          "literal": "나는 / 발견했다 / 몇몇 예상치 못한 결과들을 / 그래서 / 나는 / 썼다 / 약간의 시간을 / 무엇이 그것들을 일으켰는지 알아내는 데",
+          "grammar": [
+            {
+              "t": "등위접속사 so = 그래서",
+              "d": "앞 문장이 원인, 뒤 문장이 결과예요. 주어+동사가 있는 두 문장을 이을 때는 so 앞에 쉼표를 찍어요."
+            },
+            {
+              "t": "spend + 시간 + V-ing",
+              "d": "'~하는 데 시간을 쓰다'. figuring out ~ 이 '무엇을 하며 시간을 썼는지' 보충해요. spend time to figure ✗"
+            },
+            {
+              "t": "간접의문문 what caused them",
+              "d": "What caused them?(무엇이 그걸 일으켰지?)이 figure out의 목적어(명사절)로 들어갔어요. what이 절 안의 주어라서 '의문사 + 동사' 순서 그대로 → '무엇이 그것들을 일으켰는지 (= 원인이 뭔지)'."
+            },
+            {
+              "t": "unexpected = un + 과거분사",
+              "d": "expected(예상된) 앞에 un이 붙어 '예상되지 않은, 예상치 못한' 형용사가 됐어요."
+            }
+          ]
+        },
+        {
+          "en": "During the analysis, I gained a new perspective and thought about how I could use these findings in the future.",
+          "ko": "분석하는 동안 새로운 관점을 얻었고, 이 결과들을 앞으로 어떻게 활용할 수 있을지 생각해 보았다.",
+          "verbs": [
+            {
+              "v": "gain",
+              "past": "gained",
+              "present": "gain / gains",
+              "pp": "gained"
+            },
+            {
+              "v": "think",
+              "past": "thought",
+              "present": "think / thinks",
+              "pp": "thought"
+            },
+            {
+              "v": "use",
+              "past": "used",
+              "present": "use / uses",
+              "pp": "used"
+            }
+          ],
+          "form": "3형식 + 1형식 · and로 동사 2개 연결",
+          "parts": [
+            [
+              "During the analysis",
+              "M",
+              "수식어 · 전치사구"
+            ],
+            [
+              "I",
+              "S",
+              "주어"
+            ],
+            [
+              "gained",
+              "V",
+              "동사 1 · 과거"
+            ],
+            [
+              "a new perspective",
+              "O",
+              "목적어"
+            ],
+            [
+              "and thought",
+              "V",
+              "동사 2 · 과거"
+            ],
+            [
+              "about how I could use these findings in the future",
+              "M",
+              "수식어 · 전치사 + 간접의문문"
+            ]
+          ],
+          "literal": "분석하는 동안 / 나는 / 얻었다 / 새로운 관점을 / 그리고 생각했다 / 내가 이 결과들을 앞으로 어떻게 쓸 수 있을지에 대해",
+          "grammar": [
+            {
+              "t": "during + 명사 vs while + 주어 + 동사",
+              "d": "during the analysis = while I was analyzing the data. during 뒤에는 명사, while 뒤에는 절(주어+동사)이 와요."
+            },
+            {
+              "t": "간접의문문 how I could use ~",
+              "d": "How could I use these findings?가 전치사 about의 목적어(명사절)로 들어가면서 '의문사 + 주어 + 동사' 어순으로 바뀌었어요: how I could use ✓ / how could I use ✗. '어떻게 ~할 수 있을지'로 해석."
+            },
+            {
+              "t": "could = 과거 시점의 가능성",
+              "d": "생각한 때가 과거(thought)라서 can 대신 could로 시제를 맞췄어요 → '~할 수 있을지'."
+            },
+            {
+              "t": "findings = (조사·분석) 결과",
+              "d": "find(찾다)에서 나온 명사로 보통 복수형. these findings = 이번에 알아낸 결과들"
+            }
+          ]
+        },
+        {
+          "en": "At the end of the day, I reviewed the remaining tasks and planned what to work on tomorrow.",
+          "ko": "하루를 마무리하며 남은 업무를 검토하고 내일 무엇을 할지 계획했다.",
+          "verbs": [
+            {
+              "v": "review",
+              "past": "reviewed",
+              "present": "review / reviews",
+              "pp": "reviewed"
+            },
+            {
+              "v": "plan",
+              "past": "planned",
+              "present": "plan / plans",
+              "pp": "planned"
+            },
+            {
+              "v": "work on",
+              "past": "worked on",
+              "present": "work on / works on",
+              "pp": "worked on"
+            }
+          ],
+          "form": "3형식 · S + V + O (and로 동사 2개 연결)",
+          "parts": [
+            [
+              "At the end of the day",
+              "M",
+              "수식어 · 전치사구"
+            ],
+            [
+              "I",
+              "S",
+              "주어"
+            ],
+            [
+              "reviewed",
+              "V",
+              "동사 1 · 과거"
+            ],
+            [
+              "the remaining tasks",
+              "O",
+              "목적어 1"
+            ],
+            [
+              "and planned",
+              "V",
+              "동사 2 · 과거"
+            ],
+            [
+              "what to work on tomorrow",
+              "O",
+              "목적어 2 · 의문사 + to부정사"
+            ]
+          ],
+          "literal": "하루가 끝날 무렵 / 나는 / 검토했다 / 남아 있는 업무들을 / 그리고 계획했다 / 내일 무엇을 작업할지를",
+          "grammar": [
+            {
+              "t": "의문사 + to부정사 = 명사구",
+              "d": "what to work on = '무엇을 작업할지'. planned의 목적어 역할을 하는 명사구예요. = what I should work on. 같은 꼴: how to use(사용법), where to go(어디로 갈지)"
+            },
+            {
+              "t": "현재분사 remaining",
+              "d": "remaining이 tasks를 꾸며요. 업무가 '남아 있는' 능동의 상태라 현재분사 → '남은 업무'."
+            },
+            {
+              "t": "at the end of the day 두 가지 뜻",
+              "d": "여기서는 글자 그대로 '하루가 끝날 무렵'. Day 32 핵심 표현처럼 '결국, 따지고 보면'이라는 관용 뜻도 있으니 문맥으로 구분하세요."
+            },
+            {
+              "t": "plan – planned",
+              "d": "단모음 + 자음으로 끝나는 짧은 동사는 자음을 겹치고 -ed: plan → planned, stop → stopped"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "q": "How did the writer start the day?",
+          "answer": "They started the day by reviewing customer inquiry data.",
+          "answerKo": "고객 문의 데이터를 검토하는 것으로 하루를 시작했어요."
+        },
+        {
+          "q": "What did the writer discover through data analysis?",
+          "answer": "They discovered recurring issues and organized the related information.",
+          "answerKo": "반복되는 이슈를 발견하고 관련 정보를 정리했어요."
+        },
+        {
+          "q": "Why did the writer analyze the data closely?",
+          "answer": "To find insights that could help improve the customer experience.",
+          "answerKo": "고객 경험을 개선하는 데 도움이 될 인사이트를 찾기 위해서요."
+        },
+        {
+          "q": "What did the writer do after finding unexpected results?",
+          "answer": "They spent some time figuring out what caused them.",
+          "answerKo": "원인이 무엇인지 알아내는 데 시간을 썼어요."
+        },
+        {
+          "q": "What did the writer do at the end of the day?",
+          "answer": "They reviewed the remaining tasks and planned what to work on tomorrow.",
+          "answerKo": "남은 업무를 검토하고 내일 할 일을 계획했어요."
+        }
+      ]
     }
   ],
 
@@ -16049,6 +16846,26 @@ window.CONTENT = {
       "tips": [
         "`struggle with ~` = ~로 고전하다",
         "과거완료진행 `had been ~ing` = 그전부터 계속 ~하고 있었다"
+      ]
+    },
+    {
+      "id": "c43-1",
+      "day": 43,
+      "ko": "나는 이메일을 확인하는 것으로 하루를 시작했어.",
+      "en": "I started my day by checking my emails.",
+      "tips": [
+        "`start one's day by ~ing` = ~하는 것으로 하루를 시작하다",
+        "전치사 `by` 뒤 동사는 동명사(V-ing)"
+      ]
+    },
+    {
+      "id": "c43-2",
+      "day": 43,
+      "ko": "예상치 못한 결과가 나와서 원인을 알아내는 데 시간을 좀 썼어.",
+      "en": "I got some unexpected results, so I spent some time figuring out what caused them.",
+      "tips": [
+        "`spend time ~ing` = ~하는 데 시간을 쓰다",
+        "`what caused them` = 간접의문문 (what이 주어라 어순 그대로)"
       ]
     }
   ],
@@ -60416,6 +61233,306 @@ window.CONTENT = {
       "hints": [
         "particularly",
         "spicy"
+      ]
+    },
+    {
+      "id": "it-2576",
+      "type": "it",
+      "src": "d:day43:0",
+      "ko": "저는 보통 슬랙 메시지를 확인하는 걸로 하루를 시작해요.",
+      "en": "I usually start my day by checking Slack messages.",
+      "hints": [
+        "start my day by"
+      ]
+    },
+    {
+      "id": "it-2577",
+      "type": "it",
+      "src": "d:day43:0",
+      "ko": "대시보드 확인하는 걸로 하루를 시작하세요?",
+      "en": "Do you start your day by checking the dashboard?",
+      "hints": [
+        "start your day by"
+      ]
+    },
+    {
+      "id": "life-1581",
+      "type": "life",
+      "src": "d:day43:0",
+      "ko": "나는 물 한 잔 마시는 걸로 하루를 시작해.",
+      "en": "I start my day by drinking a glass of water.",
+      "hints": [
+        "start my day by"
+      ]
+    },
+    {
+      "id": "it-2578",
+      "type": "it",
+      "src": "d:day43:1",
+      "ko": "오늘 고객 문의가 평소보다 두 배 많았어요.",
+      "en": "We got twice as many customer inquiries as usual today.",
+      "hints": [
+        "customer inquiry"
+      ]
+    },
+    {
+      "id": "it-2579",
+      "type": "it",
+      "src": "d:day43:1",
+      "ko": "고객 문의는 보통 누가 처리해요?",
+      "en": "Who usually handles customer inquiries?",
+      "hints": [
+        "customer inquiry"
+      ]
+    },
+    {
+      "id": "life-1582",
+      "type": "life",
+      "src": "d:day43:1",
+      "ko": "그 가게는 고객 문의에 정말 빨리 답해 줘.",
+      "en": "That store answers customer inquiries really quickly.",
+      "hints": [
+        "customer inquiry"
+      ]
+    },
+    {
+      "id": "it-2580",
+      "type": "it",
+      "src": "d:day43:2",
+      "ko": "버그를 심각도별로 분류해 주세요.",
+      "en": "Please categorize the bugs by severity.",
+      "hints": [
+        "categorize"
+      ]
+    },
+    {
+      "id": "it-2581",
+      "type": "it",
+      "src": "d:day43:2",
+      "ko": "이 로그들은 어떤 기준으로 분류했어요?",
+      "en": "How did you categorize these logs?",
+      "hints": [
+        "categorize"
+      ]
+    },
+    {
+      "id": "life-1583",
+      "type": "life",
+      "src": "d:day43:2",
+      "ko": "사진을 여행지별로 분류해 놨어.",
+      "en": "I categorized my photos by trip.",
+      "hints": [
+        "categorize"
+      ]
+    },
+    {
+      "id": "it-2582",
+      "type": "it",
+      "src": "d:day43:3",
+      "ko": "이건 매주 반복되는 문제라서 제대로 고쳐야 해요.",
+      "en": "This is a recurring issue every week, so we need to fix it properly.",
+      "hints": [
+        "recurring issue"
+      ]
+    },
+    {
+      "id": "it-2583",
+      "type": "it",
+      "src": "d:day43:3",
+      "ko": "반복되는 문제 목록 정리해 둔 거 있어요?",
+      "en": "Do you have a list of recurring issues?",
+      "hints": [
+        "recurring issue"
+      ]
+    },
+    {
+      "id": "life-1584",
+      "type": "life",
+      "src": "d:day43:3",
+      "ko": "허리 통증이 나한테는 계속 반복되는 문제야.",
+      "en": "Back pain is a recurring issue for me.",
+      "hints": [
+        "recurring issue"
+      ]
+    },
+    {
+      "id": "it-2584",
+      "type": "it",
+      "src": "d:day43:4",
+      "ko": "내일 아침 회의에서 이 프로젝트 진행 상황을 공유할게요.",
+      "en": "I'll share updates on this project at tomorrow's morning meeting.",
+      "hints": [
+        "share updates on"
+      ]
+    },
+    {
+      "id": "it-2585",
+      "type": "it",
+      "src": "d:day43:4",
+      "ko": "마이그레이션 진행 상황 공유해 줄 수 있어요?",
+      "en": "Can you share updates on the migration?",
+      "hints": [
+        "share updates on"
+      ]
+    },
+    {
+      "id": "life-1585",
+      "type": "life",
+      "src": "d:day43:4",
+      "ko": "이사 진행 상황은 단톡방에 공유할게.",
+      "en": "I'll share updates on the move in the group chat.",
+      "hints": [
+        "share updates on"
+      ]
+    },
+    {
+      "id": "it-2586",
+      "type": "it",
+      "src": "d:day43:5",
+      "ko": "진행 중인 작업이 너무 많아서 새 요청은 다음 주에 볼게요.",
+      "en": "I have too much ongoing work, so I'll look at new requests next week.",
+      "hints": [
+        "ongoing"
+      ]
+    },
+    {
+      "id": "it-2587",
+      "type": "it",
+      "src": "d:day43:5",
+      "ko": "지금 진행 중인 이슈가 몇 개예요?",
+      "en": "How many ongoing issues are there right now?",
+      "hints": [
+        "ongoing"
+      ]
+    },
+    {
+      "id": "life-1586",
+      "type": "life",
+      "src": "d:day43:5",
+      "ko": "우리 집 리모델링이 아직 진행 중이야.",
+      "en": "Our home renovation is still ongoing.",
+      "hints": [
+        "ongoing"
+      ]
+    },
+    {
+      "id": "it-2588",
+      "type": "it",
+      "src": "d:day43:6",
+      "ko": "보고서 보내기 전에 수치부터 검증해야 해요.",
+      "en": "We need to validate the numbers before sending the report.",
+      "hints": [
+        "validate the numbers"
+      ]
+    },
+    {
+      "id": "it-2589",
+      "type": "it",
+      "src": "d:day43:6",
+      "ko": "이 대시보드 수치는 누가 검증했어요?",
+      "en": "Who validated the numbers on this dashboard?",
+      "hints": [
+        "validate the numbers"
+      ]
+    },
+    {
+      "id": "life-1587",
+      "type": "life",
+      "src": "d:day43:6",
+      "ko": "가계부 수치를 영수증이랑 맞춰서 검증해 봤어.",
+      "en": "I validated the numbers in my budget against my receipts.",
+      "hints": [
+        "validate the numbers"
+      ]
+    },
+    {
+      "id": "it-2590",
+      "type": "it",
+      "src": "d:day43:7",
+      "ko": "어젯밤 장애 원인이 뭔지 알아냈어요.",
+      "en": "I figured out what caused the outage last night.",
+      "hints": [
+        "figure out what caused"
+      ]
+    },
+    {
+      "id": "it-2591",
+      "type": "it",
+      "src": "d:day43:7",
+      "ko": "매출이 떨어진 원인을 알아냈어요?",
+      "en": "Did you figure out what caused the drop in sales?",
+      "hints": [
+        "figure out what caused"
+      ]
+    },
+    {
+      "id": "life-1588",
+      "type": "life",
+      "src": "d:day43:7",
+      "ko": "알레르기 원인이 뭔지 아직 못 알아냈어.",
+      "en": "I still haven't figured out what caused my allergy.",
+      "hints": [
+        "figure out what caused"
+      ]
+    },
+    {
+      "id": "it-2592",
+      "type": "it",
+      "src": "d:day43:8",
+      "ko": "고객 인터뷰를 하면서 새로운 관점을 얻었어요.",
+      "en": "I gained a new perspective from the customer interviews.",
+      "hints": [
+        "gain a new perspective"
+      ]
+    },
+    {
+      "id": "it-2593",
+      "type": "it",
+      "src": "d:day43:8",
+      "ko": "이번 컨퍼런스에서 새로운 관점을 얻었어요?",
+      "en": "Did you gain a new perspective at this conference?",
+      "hints": [
+        "gain a new perspective"
+      ]
+    },
+    {
+      "id": "life-1589",
+      "type": "life",
+      "src": "d:day43:8",
+      "ko": "여행하면서 삶에 대한 새로운 관점을 얻었어.",
+      "en": "I gained a new perspective on life while traveling.",
+      "hints": [
+        "gain a new perspective"
+      ]
+    },
+    {
+      "id": "it-2594",
+      "type": "it",
+      "src": "d:day43:9",
+      "ko": "남은 업무는 내일 오전까지 끝낼게요.",
+      "en": "I'll finish the remaining tasks by tomorrow morning.",
+      "hints": [
+        "remaining tasks"
+      ]
+    },
+    {
+      "id": "it-2595",
+      "type": "it",
+      "src": "d:day43:9",
+      "ko": "이번 스프린트에 남은 업무가 뭐예요?",
+      "en": "What are the remaining tasks for this sprint?",
+      "hints": [
+        "remaining tasks"
+      ]
+    },
+    {
+      "id": "life-1590",
+      "type": "life",
+      "src": "d:day43:9",
+      "ko": "이사 전에 남은 일들을 목록으로 정리했어.",
+      "en": "I listed the remaining tasks before the move.",
+      "hints": [
+        "remaining tasks"
       ]
     }
   ],

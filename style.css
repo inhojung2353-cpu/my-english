@@ -474,3 +474,8 @@ a.day-link { display: block; text-decoration: none; color: var(--primary); }
 .spk-part.r-M { border-style: dashed; }
 .spk-literal { margin-top: 8px; padding: 8px 10px; border-radius: 10px; background: var(--bg); font-size: 14px; line-height: 1.5; word-break: keep-all; }
 .spk-literal b { color: var(--muted); font-size: 12px; margin-right: 4px; }
+
+/* Dialog 문장별 문법 분석 */
+.anal .anal-en { font-weight: 700; }
+.anal .anal-ko { font-size: 15px; font-weight: 600; line-height: 1.5; word-break: keep-all; }
+.section-title.row-between { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
