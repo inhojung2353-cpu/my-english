@@ -12022,6 +12022,1597 @@ window.CONTENT = {
         }
       ],
       "date": "2026-11-28"
+    },
+    {
+      "id": "s051",
+      "en": "I've been meaning to ask you about the new project.",
+      "ko": "새 프로젝트에 대해 너에게 물어보려고 했어.",
+      "words": [
+        [
+          "have been meaning to ~",
+          "(전부터) ~하려고 했다, ~할 생각이었다"
+        ],
+        [
+          "ask A about B",
+          "A에게 B에 대해 묻다"
+        ],
+        [
+          "project",
+          "프로젝트, 과제"
+        ]
+      ],
+      "verbs": [
+        {
+          "v": "mean",
+          "past": "meant",
+          "present": "mean / means",
+          "pp": "meant"
+        },
+        {
+          "v": "ask",
+          "past": "asked",
+          "present": "ask / asks",
+          "pp": "asked"
+        }
+      ],
+      "form": "3형식 · S + V + O (현재완료진행)",
+      "parts": [
+        [
+          "I",
+          "S",
+          "주어"
+        ],
+        [
+          "'ve been meaning",
+          "V",
+          "동사 · 현재완료진행"
+        ],
+        [
+          "to ask you",
+          "O",
+          "목적어 · to부정사(명사적 용법)"
+        ],
+        [
+          "about the new project",
+          "M",
+          "수식어 · 전치사구"
+        ]
+      ],
+      "literal": "나는 / (계속) 의도해 왔다 / 너에게 묻는 것을 / 새 프로젝트에 대해",
+      "grammar": [
+        {
+          "t": "현재완료진행 have been ~ing",
+          "d": "과거 어느 때부터 지금까지 계속 이어지는 일을 나타내요. I've been meaning은 '전부터 계속 ~하려고 마음먹고 있었다(그런데 아직 못 했다)'는 뉘앙스예요."
+        },
+        {
+          "t": "mean + to부정사 (명사적 용법)",
+          "d": "mean to do = '~할 작정이다'. to ask you가 mean의 목적어로 '묻는 것을'이라고 해석돼요. ✗ meaning asking (mean ~ing는 '~을 의미하다'로 뜻이 달라져요)."
+        },
+        {
+          "t": "회화 패턴 I've been meaning to ~",
+          "d": "'안 그래도 ~하려고 했는데'라며 말을 꺼낼 때 쓰는 자연스러운 표현이에요. 예) I've been meaning to call you."
+        }
+      ],
+      "date": "2026-12-05"
+    },
+    {
+      "id": "s052",
+      "en": "I didn't expect things to get this complicated.",
+      "ko": "일이 이렇게 복잡해질 줄은 몰랐어.",
+      "words": [
+        [
+          "expect A to ~",
+          "A가 ~할 거라고 예상하다"
+        ],
+        [
+          "things",
+          "상황, 일 (막연한 전체 상황)"
+        ],
+        [
+          "get + 형용사",
+          "~해지다"
+        ],
+        [
+          "this + 형용사",
+          "이렇게 ~한 (정도 부사)"
+        ],
+        [
+          "complicated",
+          "복잡한"
+        ]
+      ],
+      "verbs": [
+        {
+          "v": "expect",
+          "past": "expected",
+          "present": "expect / expects",
+          "pp": "expected"
+        },
+        {
+          "v": "get",
+          "past": "got",
+          "present": "get / gets",
+          "pp": "got / gotten"
+        }
+      ],
+      "form": "5형식 · S + V + O + OC",
+      "parts": [
+        [
+          "I",
+          "S",
+          "주어"
+        ],
+        [
+          "didn't expect",
+          "V",
+          "동사 · 과거 부정"
+        ],
+        [
+          "things",
+          "O",
+          "목적어"
+        ],
+        [
+          "to get this complicated",
+          "OC",
+          "목적격 보어 · to부정사"
+        ]
+      ],
+      "literal": "나는 / 예상하지 않았다 / 일이 / 이렇게 복잡해질 거라고",
+      "grammar": [
+        {
+          "t": "5형식 expect + 목적어 + to부정사",
+          "d": "목적어(things)와 to부정사(to get ~)가 '주어-동사' 관계예요 → '일이 ~해질 거라고 예상하다'. 이런 동사로 want, ask, tell, allow 등이 있어요."
+        },
+        {
+          "t": "get + 형용사 = ~해지다 (2형식 동사)",
+          "d": "to부정사 안에서 get은 상태 변화를 나타내요. get complicated = 복잡해지다. 비슷하게 get better, get worse, get tired."
+        },
+        {
+          "t": "this + 형용사 (부사 this)",
+          "d": "this가 형용사 complicated를 꾸미는 부사로 '이 정도로, 이렇게'라는 뜻이에요. 예) I didn't think it would be this hard."
+        }
+      ],
+      "date": "2026-12-05"
+    },
+    {
+      "id": "s053",
+      "en": "Let's put this aside for now and focus on the main issue.",
+      "ko": "일단 이건 제쳐두고 핵심 문제에 집중하자.",
+      "words": [
+        [
+          "put ~ aside",
+          "~을 제쳐 두다, 보류하다"
+        ],
+        [
+          "for now",
+          "일단은, 당분간"
+        ],
+        [
+          "focus on",
+          "~에 집중하다"
+        ],
+        [
+          "main issue",
+          "핵심 문제"
+        ]
+      ],
+      "verbs": [
+        {
+          "v": "put aside",
+          "past": "put aside",
+          "present": "put aside / puts aside",
+          "pp": "put aside"
+        },
+        {
+          "v": "focus on",
+          "past": "focused on",
+          "present": "focus on / focuses on",
+          "pp": "focused on"
+        }
+      ],
+      "form": "5형식 · (Let's) V + O + OC — OC 두 개가 and로 연결",
+      "parts": [
+        [
+          "Let",
+          "V",
+          "동사 · 사역동사"
+        ],
+        [
+          "'s (us)",
+          "O",
+          "목적어"
+        ],
+        [
+          "put this aside for now",
+          "OC",
+          "목적격 보어 ① · 원형부정사"
+        ],
+        [
+          "and focus on the main issue",
+          "OC",
+          "목적격 보어 ② · 원형부정사 (and로 병렬)"
+        ]
+      ],
+      "literal": "~하자 / 이것을 제쳐 두고 / 일단은 / 그리고 집중하자 / 핵심 문제에",
+      "grammar": [
+        {
+          "t": "Let's + 동사원형 ~ and + 동사원형",
+          "d": "Let's 뒤에 동사원형 두 개(put, focus)가 and로 병렬 연결됐어요. ✗ and focusing — 앞과 같은 형태(원형)를 맞춰야 해요."
+        },
+        {
+          "t": "구동사 put + 대명사 + aside",
+          "d": "목적어가 대명사(this, it)이면 동사와 부사 사이에 넣어요. put this aside ✓ / put aside this △. 명사면 put aside the issue도 가능해요."
+        },
+        {
+          "t": "for now",
+          "d": "'지금으로서는, 일단은' — 나중에 바뀔 수 있다는 뉘앙스예요 (Dialog Day 1 핵심 표현)."
+        }
+      ],
+      "date": "2026-12-05"
+    },
+    {
+      "id": "s054",
+      "en": "I couldn't figure out why the numbers were different.",
+      "ko": "수치가 왜 다른지 알아낼 수 없었어.",
+      "words": [
+        [
+          "figure out",
+          "알아내다, 이해하다"
+        ],
+        [
+          "numbers",
+          "수치, 숫자"
+        ],
+        [
+          "different",
+          "다른"
+        ]
+      ],
+      "verbs": [
+        {
+          "v": "can",
+          "past": "could",
+          "present": "can",
+          "pp": "— (조동사)"
+        },
+        {
+          "v": "figure out",
+          "past": "figured out",
+          "present": "figure out / figures out",
+          "pp": "figured out"
+        },
+        {
+          "v": "be",
+          "past": "was / were",
+          "present": "am / is / are",
+          "pp": "been"
+        }
+      ],
+      "form": "3형식 · S + V + O (목적어 = 간접의문문)",
+      "parts": [
+        [
+          "I",
+          "S",
+          "주어"
+        ],
+        [
+          "couldn't figure out",
+          "V",
+          "동사 · 조동사 과거 부정 + 구동사"
+        ],
+        [
+          "why the numbers were different",
+          "O",
+          "목적어 · 간접의문문(명사절)"
+        ]
+      ],
+      "literal": "나는 / 알아낼 수 없었다 / 왜 수치들이 달랐는지를",
+      "grammar": [
+        {
+          "t": "간접의문문 why + 주어 + 동사",
+          "d": "의문문이 문장 속 목적어로 들어가면 '의문사 + 주어 + 동사' 어순이 돼요. ✗ why were the numbers different → ✓ why the numbers were different. '왜 ~인지'로 해석해요."
+        },
+        {
+          "t": "couldn't = can의 과거 부정",
+          "d": "과거에 '~할 수 없었다'는 능력·가능성을 나타내요."
+        },
+        {
+          "t": "시제 일치",
+          "d": "주절이 과거(couldn't)라 간접의문문 안의 be동사도 과거 were로 맞췄어요."
+        }
+      ],
+      "date": "2026-12-05"
+    },
+    {
+      "id": "s055",
+      "en": "It turned out that the source data was incorrect.",
+      "ko": "알고 보니 원천 데이터가 잘못되어 있었어.",
+      "words": [
+        [
+          "it turns out that ~",
+          "알고 보니 ~이다, ~로 밝혀지다"
+        ],
+        [
+          "source data",
+          "원천 데이터, 원본 데이터"
+        ],
+        [
+          "incorrect",
+          "잘못된, 틀린"
+        ]
+      ],
+      "verbs": [
+        {
+          "v": "turn out",
+          "past": "turned out",
+          "present": "turn out / turns out",
+          "pp": "turned out"
+        },
+        {
+          "v": "be",
+          "past": "was / were",
+          "present": "am / is / are",
+          "pp": "been"
+        }
+      ],
+      "form": "1형식 · 가주어 It + V + 진주어(that절)",
+      "parts": [
+        [
+          "It",
+          "S",
+          "가주어 (해석 안 함)"
+        ],
+        [
+          "turned out",
+          "V",
+          "동사 · 구동사 과거"
+        ],
+        [
+          "that the source data was incorrect",
+          "S",
+          "진주어 · that절(명사절)"
+        ]
+      ],
+      "literal": "(~라는 것이) / 드러났다 / 원천 데이터가 틀렸다는 것이 → 알고 보니 ~였다",
+      "grammar": [
+        {
+          "t": "가주어 it ~ that절",
+          "d": "진짜 주어(that절)가 길어서 뒤로 보내고 자리에 It을 둔 구조예요. It은 해석하지 않고 that절을 주어로 해석해요: '원천 데이터가 틀렸다는 것이 드러났다'."
+        },
+        {
+          "t": "turn out (that) ~ = 알고 보니 ~이다",
+          "d": "예상과 다른 결과가 밝혀질 때 써요. 같은 뜻으로 The source data turned out to be incorrect. (주어 + turned out + to be)로도 말할 수 있어요."
+        },
+        {
+          "t": "that절 안: 2형식",
+          "d": "the source data(S) + was(V) + incorrect(C). 주절이 과거라 was로 시제 일치."
+        }
+      ],
+      "date": "2026-12-05"
+    },
+    {
+      "id": "s056",
+      "en": "I was about to leave when my manager called me.",
+      "ko": "막 퇴근하려던 참에 매니저가 나를 불렀어.",
+      "words": [
+        [
+          "be about to ~",
+          "막 ~하려던 참이다"
+        ],
+        [
+          "leave",
+          "떠나다, (회사에서) 나가다"
+        ],
+        [
+          "manager",
+          "매니저, 관리자"
+        ],
+        [
+          "call",
+          "부르다, 전화하다"
+        ]
+      ],
+      "verbs": [
+        {
+          "v": "be",
+          "past": "was / were",
+          "present": "am / is / are",
+          "pp": "been"
+        },
+        {
+          "v": "leave",
+          "past": "left",
+          "present": "leave / leaves",
+          "pp": "left"
+        },
+        {
+          "v": "call",
+          "past": "called",
+          "present": "call / calls",
+          "pp": "called"
+        }
+      ],
+      "form": "2형식 주절 (S + V + C) + 부사절 when (3형식)",
+      "parts": [
+        [
+          "I",
+          "S",
+          "주어"
+        ],
+        [
+          "was",
+          "V",
+          "동사 · be동사 과거"
+        ],
+        [
+          "about to leave",
+          "C",
+          "보어 · be about to 구문"
+        ],
+        [
+          "when my manager called me",
+          "M",
+          "수식어 · 시간 부사절 (S + V + O)"
+        ]
+      ],
+      "literal": "나는 / 막 떠나려던 참이었다 / 그때 매니저가 나를 불렀다",
+      "grammar": [
+        {
+          "t": "be about to + 동사원형",
+          "d": "'막 ~하려고 하다' — 아주 가까운 미래를 나타내요. 과거형 was about to는 '막 ~하려던 참이었다'."
+        },
+        {
+          "t": "was about to ~ when ... (그때 ~했다)",
+          "d": "'~하려던 참에 ...가 일어났다'는 패턴이에요. when절은 '~할 때'보다 '그때 (마침)'으로 자연스럽게 해석해요. 비슷한 구조: I was having lunch when he called."
+        },
+        {
+          "t": "leave 단독 사용",
+          "d": "목적어 없이 leave만 쓰면 '(그 자리를) 떠나다' — 맥락상 '퇴근하다'로 해석돼요. leave work도 같은 뜻."
+        }
+      ],
+      "date": "2026-12-05"
+    },
+    {
+      "id": "s057",
+      "en": "We should take a closer look at the results before making a decision.",
+      "ko": "결정을 내리기 전에 결과를 좀 더 자세히 살펴봐야 해.",
+      "words": [
+        [
+          "take a closer look at",
+          "~을 더 자세히 살펴보다"
+        ],
+        [
+          "results",
+          "결과"
+        ],
+        [
+          "make a decision",
+          "결정을 내리다"
+        ]
+      ],
+      "verbs": [
+        {
+          "v": "should",
+          "past": "should",
+          "present": "should",
+          "pp": "— (조동사)"
+        },
+        {
+          "v": "take",
+          "past": "took",
+          "present": "take / takes",
+          "pp": "taken"
+        },
+        {
+          "v": "make",
+          "past": "made",
+          "present": "make / makes",
+          "pp": "made"
+        }
+      ],
+      "form": "3형식 · S + V + O",
+      "parts": [
+        [
+          "We",
+          "S",
+          "주어"
+        ],
+        [
+          "should take",
+          "V",
+          "동사 · 조동사 should + 원형"
+        ],
+        [
+          "a closer look",
+          "O",
+          "목적어"
+        ],
+        [
+          "at the results",
+          "M",
+          "수식어 · 전치사구 (look at)"
+        ],
+        [
+          "before making a decision",
+          "M",
+          "수식어 · 전치사 before + 동명사"
+        ]
+      ],
+      "literal": "우리는 / 해야 한다 / 더 가까운 봄을 / 결과에 대해 / 결정을 내리기 전에",
+      "grammar": [
+        {
+          "t": "전치사 + 동명사 (before making)",
+          "d": "before가 전치사로 쓰여 뒤에 동명사 making이 와요. '결정을 내리기 전에'. 주어가 같으면 before we make a decision을 before making a decision으로 줄일 수 있어요. ✗ before make"
+        },
+        {
+          "t": "take a look → take a closer look",
+          "d": "look을 명사로 쓰는 표현에 비교급 closer를 넣어 '더 자세히(가까이) 보다'가 됐어요. have a look도 비슷해요."
+        },
+        {
+          "t": "should = ~해야 한다 (조언·제안)",
+          "d": "must보다 부드러운 의무·권유예요."
+        }
+      ],
+      "date": "2026-12-05"
+    },
+    {
+      "id": "s058",
+      "en": "I don't want to rush into anything without checking the details.",
+      "ko": "세부 사항을 확인하지 않고 성급하게 결정하고 싶지는 않아.",
+      "words": [
+        [
+          "rush into",
+          "~을 성급하게 하다, 서둘러 결정하다"
+        ],
+        [
+          "without ~ing",
+          "~하지 않고"
+        ],
+        [
+          "check",
+          "확인하다"
+        ],
+        [
+          "details",
+          "세부 사항"
+        ]
+      ],
+      "verbs": [
+        {
+          "v": "want",
+          "past": "wanted",
+          "present": "want / wants",
+          "pp": "wanted"
+        },
+        {
+          "v": "rush",
+          "past": "rushed",
+          "present": "rush / rushes",
+          "pp": "rushed"
+        },
+        {
+          "v": "check",
+          "past": "checked",
+          "present": "check / checks",
+          "pp": "checked"
+        }
+      ],
+      "form": "3형식 · S + V + O (O = to부정사)",
+      "parts": [
+        [
+          "I",
+          "S",
+          "주어"
+        ],
+        [
+          "don't want",
+          "V",
+          "동사 · 현재 부정"
+        ],
+        [
+          "to rush into anything",
+          "O",
+          "목적어 · to부정사(명사적 용법)"
+        ],
+        [
+          "without checking the details",
+          "M",
+          "수식어 · 전치사 without + 동명사"
+        ]
+      ],
+      "literal": "나는 / 원하지 않는다 / 무엇이든 서둘러 하는 것을 / 세부 사항을 확인하지 않고",
+      "grammar": [
+        {
+          "t": "want + to부정사 (명사적 용법)",
+          "d": "to rush into ~가 want의 목적어로 '~하는 것을'로 해석돼요. want는 동명사가 아니라 to부정사를 목적어로 써요. ✗ want rushing"
+        },
+        {
+          "t": "without + 동명사 = ~하지 않고",
+          "d": "전치사 without 뒤에는 동명사가 와요. without checking = 확인하지 않고. ✗ without check"
+        },
+        {
+          "t": "부정문 + anything",
+          "d": "부정문에서는 something 대신 anything을 써서 '아무것도 / 어떤 것이든'의 뜻이 돼요."
+        }
+      ],
+      "date": "2026-12-05"
+    },
+    {
+      "id": "s059",
+      "en": "I've been trying to find a way to make this process more efficient.",
+      "ko": "이 과정을 더 효율적으로 만들 방법을 찾으려고 노력해 왔어.",
+      "words": [
+        [
+          "try to ~",
+          "~하려고 노력하다"
+        ],
+        [
+          "find a way to ~",
+          "~할 방법을 찾다"
+        ],
+        [
+          "process",
+          "과정, 프로세스"
+        ],
+        [
+          "efficient",
+          "효율적인"
+        ]
+      ],
+      "verbs": [
+        {
+          "v": "try",
+          "past": "tried",
+          "present": "try / tries",
+          "pp": "tried"
+        },
+        {
+          "v": "find",
+          "past": "found",
+          "present": "find / finds",
+          "pp": "found"
+        },
+        {
+          "v": "make",
+          "past": "made",
+          "present": "make / makes",
+          "pp": "made"
+        }
+      ],
+      "form": "3형식 · S + V + O (현재완료진행) — O 안에 5형식 make",
+      "parts": [
+        [
+          "I",
+          "S",
+          "주어"
+        ],
+        [
+          "'ve been trying",
+          "V",
+          "동사 · 현재완료진행"
+        ],
+        [
+          "to find a way",
+          "O",
+          "목적어 · to부정사(명사적 용법)"
+        ],
+        [
+          "to make this process more efficient",
+          "M",
+          "수식어 · to부정사(형용사적 용법) — a way를 꾸밈"
+        ]
+      ],
+      "literal": "나는 / (계속) 노력해 왔다 / 방법을 찾는 것을 / 이 과정을 더 효율적으로 만들",
+      "grammar": [
+        {
+          "t": "to부정사 두 가지 용법이 한 문장에",
+          "d": "① to find a way: try의 목적어(명사적 용법, '찾는 것을'). ② to make ~: 명사 a way를 뒤에서 꾸미는 형용사적 용법 '~할 방법'."
+        },
+        {
+          "t": "5형식 make + 목적어 + 형용사",
+          "d": "make this process more efficient = '이 과정을 더 효율적으로 만들다'. 목적어(this process) = 보어(more efficient) 관계. ✗ efficiently (부사 X, 형용사 보어)"
+        },
+        {
+          "t": "현재완료진행 have been trying",
+          "d": "얼마 전부터 지금까지 계속 노력 중이라는 뜻이에요."
+        }
+      ],
+      "date": "2026-12-05"
+    },
+    {
+      "id": "s060",
+      "en": "The issue seems to have been caused by a recent update.",
+      "ko": "그 문제는 최근 업데이트 때문에 발생한 것 같아.",
+      "words": [
+        [
+          "seem to ~",
+          "~인 것 같다"
+        ],
+        [
+          "be caused by",
+          "~에 의해 발생하다, ~ 때문에 생기다"
+        ],
+        [
+          "recent",
+          "최근의"
+        ],
+        [
+          "update",
+          "업데이트"
+        ]
+      ],
+      "verbs": [
+        {
+          "v": "seem",
+          "past": "seemed",
+          "present": "seem / seems",
+          "pp": "seemed"
+        },
+        {
+          "v": "cause",
+          "past": "caused",
+          "present": "cause / causes",
+          "pp": "caused"
+        }
+      ],
+      "form": "2형식 · S + V + C (C = 완료 수동 to부정사)",
+      "parts": [
+        [
+          "The issue",
+          "S",
+          "주어"
+        ],
+        [
+          "seems",
+          "V",
+          "동사 · 2형식 동사"
+        ],
+        [
+          "to have been caused",
+          "C",
+          "보어 · 완료형 수동 to부정사"
+        ],
+        [
+          "by a recent update",
+          "M",
+          "수식어 · 행위자 by"
+        ]
+      ],
+      "literal": "그 문제는 / ~인 것 같다 / (이미) 발생되었던 것 / 최근 업데이트에 의해",
+      "grammar": [
+        {
+          "t": "seem + to부정사 = ~인 것 같다",
+          "d": "seem은 2형식 동사이고 to부정사가 보어예요. It seems that the issue was caused by ~로 바꿔 쓸 수 있어요."
+        },
+        {
+          "t": "완료부정사 to have p.p. (시제 차이)",
+          "d": "'같다'(seems, 현재)보다 '발생한 일'(과거)이 먼저일 때 to have + p.p.를 써요. to be caused면 '지금 발생되는 것 같다'가 돼요."
+        },
+        {
+          "t": "수동태 be caused by",
+          "d": "문제는 업데이트에 의해 '일으켜진' 것이라 수동이에요: to have been caused (완료 + 수동). '~ 때문에 생겼다'로 해석하면 자연스러워요."
+        }
+      ],
+      "date": "2026-12-05"
+    },
+    {
+      "id": "s061",
+      "en": "I was so caught up in work that I forgot to have lunch.",
+      "ko": "일에 너무 몰두한 나머지 점심 먹는 걸 깜빡했어.",
+      "words": [
+        [
+          "be caught up in",
+          "~에 몰두하다, 빠져 있다"
+        ],
+        [
+          "so ~ that ...",
+          "너무 ~해서 ...하다"
+        ],
+        [
+          "forget to ~",
+          "~할 것을 잊다"
+        ],
+        [
+          "have lunch",
+          "점심을 먹다"
+        ]
+      ],
+      "verbs": [
+        {
+          "v": "be",
+          "past": "was / were",
+          "present": "am / is / are",
+          "pp": "been"
+        },
+        {
+          "v": "catch",
+          "past": "caught",
+          "present": "catch / catches",
+          "pp": "caught"
+        },
+        {
+          "v": "forget",
+          "past": "forgot",
+          "present": "forget / forgets",
+          "pp": "forgotten"
+        },
+        {
+          "v": "have",
+          "past": "had",
+          "present": "have / has",
+          "pp": "had"
+        }
+      ],
+      "form": "2형식 (S + V + C) + 결과의 that절 (3형식)",
+      "parts": [
+        [
+          "I",
+          "S",
+          "주어"
+        ],
+        [
+          "was",
+          "V",
+          "동사 · be동사 과거"
+        ],
+        [
+          "so caught up in work",
+          "C",
+          "보어 · 과거분사(형용사 역할)"
+        ],
+        [
+          "that I forgot to have lunch",
+          "M",
+          "수식어 · so ~ that 결과절"
+        ]
+      ],
+      "literal": "나는 / 너무 일에 빠져 있었다 / 그래서 점심 먹는 것을 잊었다",
+      "grammar": [
+        {
+          "t": "so + 형용사 + that ~ (결과)",
+          "d": "'너무 ~해서 (그 결과) ...하다'. so가 caught up을 강조하고 that절이 결과를 말해요."
+        },
+        {
+          "t": "과거분사 보어 be caught up in",
+          "d": "caught는 catch의 과거분사로 '사로잡힌' 상태를 나타내는 형용사처럼 쓰였어요 → '~에 빠져 있다, 몰두하다'."
+        },
+        {
+          "t": "forget + to부정사 vs 동명사",
+          "d": "forget to have = (앞으로) 먹어야 할 것을 잊다. forget having = (이미) 먹은 것을 잊다. 여기서는 먹을 걸 깜빡한 것이라 to부정사예요."
+        }
+      ],
+      "date": "2026-12-05"
+    },
+    {
+      "id": "s062",
+      "en": "Do you mind if we push the meeting back by an hour?",
+      "ko": "회의를 한 시간 미뤄도 괜찮을까요?",
+      "words": [
+        [
+          "Do you mind if ~?",
+          "~해도 괜찮을까요?"
+        ],
+        [
+          "push ~ back",
+          "(일정을) 미루다"
+        ],
+        [
+          "by an hour",
+          "한 시간만큼 (차이)"
+        ]
+      ],
+      "verbs": [
+        {
+          "v": "mind",
+          "past": "minded",
+          "present": "mind / minds",
+          "pp": "minded"
+        },
+        {
+          "v": "push back",
+          "past": "pushed back",
+          "present": "push back / pushes back",
+          "pp": "pushed back"
+        }
+      ],
+      "form": "3형식 의문문 · Do + S + V + O (O = if절)",
+      "parts": [
+        [
+          "Do",
+          "V",
+          "조동사 · 의문문"
+        ],
+        [
+          "you",
+          "S",
+          "주어"
+        ],
+        [
+          "mind",
+          "V",
+          "동사"
+        ],
+        [
+          "if we push the meeting back",
+          "O",
+          "목적어 역할 · if절 (S + V + O)"
+        ],
+        [
+          "by an hour",
+          "M",
+          "수식어 · 차이의 by"
+        ]
+      ],
+      "literal": "당신은 꺼리나요 / 우리가 회의를 뒤로 미루면 / 한 시간만큼",
+      "grammar": [
+        {
+          "t": "Do you mind if ~? (허락 구하기)",
+          "d": "mind = '꺼리다'라서 직역은 '~하면 꺼리시나요?'. 그래서 괜찮다는 대답은 No, not at all. / Of course not. 처럼 부정으로 해요. ✗ Yes (= 싫어요)"
+        },
+        {
+          "t": "구동사 push + 목적어 + back",
+          "d": "push the meeting back = 회의를 뒤로 미루다(postpone). 반대는 move ~ up / bring ~ forward (앞당기다)."
+        },
+        {
+          "t": "차이의 by",
+          "d": "by + 수량은 '~만큼'의 차이를 나타내요. by an hour = 한 시간만큼. 예) Sales increased by 10%."
+        }
+      ],
+      "date": "2026-12-05"
+    },
+    {
+      "id": "s063",
+      "en": "I ended up spending the whole afternoon fixing the issue.",
+      "ko": "결국 오후 내내 그 문제를 해결하는 데 시간을 보냈어.",
+      "words": [
+        [
+          "end up ~ing",
+          "결국 ~하게 되다"
+        ],
+        [
+          "spend + 시간 + ~ing",
+          "~하는 데 시간을 쓰다"
+        ],
+        [
+          "the whole afternoon",
+          "오후 내내"
+        ],
+        [
+          "fix",
+          "고치다, 해결하다"
+        ]
+      ],
+      "verbs": [
+        {
+          "v": "end up",
+          "past": "ended up",
+          "present": "end up / ends up",
+          "pp": "ended up"
+        },
+        {
+          "v": "spend",
+          "past": "spent",
+          "present": "spend / spends",
+          "pp": "spent"
+        },
+        {
+          "v": "fix",
+          "past": "fixed",
+          "present": "fix / fixes",
+          "pp": "fixed"
+        }
+      ],
+      "form": "3형식 · S + V + O (O = 동명사구)",
+      "parts": [
+        [
+          "I",
+          "S",
+          "주어"
+        ],
+        [
+          "ended up",
+          "V",
+          "동사 · 구동사 과거"
+        ],
+        [
+          "spending the whole afternoon",
+          "O",
+          "목적어 · 동명사구"
+        ],
+        [
+          "fixing the issue",
+          "M",
+          "수식어 · spend 시간 + ~ing"
+        ]
+      ],
+      "literal": "나는 / 결국 ~하게 되었다 / 오후 전체를 쓰는 것을 / 그 문제를 고치면서",
+      "grammar": [
+        {
+          "t": "end up + 동명사 = 결국 ~하게 되다",
+          "d": "계획하지 않았던 결과에 이르렀을 때 써요. ✗ ended up to spend — end up 뒤에는 ~ing가 와요."
+        },
+        {
+          "t": "spend + 시간/돈 + (in) ~ing",
+          "d": "'~하는 데 시간을 쓰다'. fixing 앞의 in은 보통 생략해요. ✗ spend ~ to fix"
+        },
+        {
+          "t": "동명사 두 개가 이어진 구조",
+          "d": "spending(end up의 목적어) → fixing(spend의 ~ing). 해석은 '결국 / 오후 내내 / 문제를 고치는 데 썼다'."
+        }
+      ],
+      "date": "2026-12-05"
+    },
+    {
+      "id": "s064",
+      "en": "I wouldn't say it's perfect, but it's definitely better than before.",
+      "ko": "완벽하다고 할 수는 없지만, 확실히 전보다 나아졌어.",
+      "words": [
+        [
+          "I wouldn't say ~",
+          "~라고까지는 못 하겠다 (완곡)"
+        ],
+        [
+          "perfect",
+          "완벽한"
+        ],
+        [
+          "definitely",
+          "확실히, 분명히"
+        ],
+        [
+          "better than before",
+          "전보다 나은"
+        ]
+      ],
+      "verbs": [
+        {
+          "v": "would",
+          "past": "would",
+          "present": "will → would",
+          "pp": "— (조동사)"
+        },
+        {
+          "v": "say",
+          "past": "said",
+          "present": "say / says",
+          "pp": "said"
+        },
+        {
+          "v": "be",
+          "past": "was / were",
+          "present": "am / is / are",
+          "pp": "been"
+        }
+      ],
+      "form": "3형식 (S + V + O) , but 2형식 (S + V + C)",
+      "parts": [
+        [
+          "I",
+          "S",
+          "주어"
+        ],
+        [
+          "wouldn't say",
+          "V",
+          "동사 · 조동사 would 부정"
+        ],
+        [
+          "(that) it's perfect",
+          "O",
+          "목적어 · that 생략 명사절"
+        ],
+        [
+          "but it's",
+          "S",
+          "but 뒤 주어 + 동사(is)"
+        ],
+        [
+          "definitely better than before",
+          "C",
+          "보어 · 비교급"
+        ]
+      ],
+      "literal": "나는 말하지 않겠다 / 그게 완벽하다고 / 하지만 그건 / 확실히 전보다 낫다",
+      "grammar": [
+        {
+          "t": "I wouldn't say ~ (완곡한 표현)",
+          "d": "would는 '(굳이 말하자면) ~하겠다'는 가정·완곡의 뉘앙스예요. I don't say보다 부드럽게 '~라고까지는 못 하겠다'는 뜻이 돼요."
+        },
+        {
+          "t": "that 생략 명사절",
+          "d": "say 뒤 (that) it's perfect가 목적어예요. 회화에서는 that을 거의 생략해요."
+        },
+        {
+          "t": "비교급 better than + 부사 definitely",
+          "d": "good의 비교급 better + than before = '전보다 나은'. definitely가 비교급 앞에서 '확실히'로 강조해요."
+        }
+      ],
+      "date": "2026-12-05"
+    },
+    {
+      "id": "s065",
+      "en": "We need to make sure the data is consistent across all dashboards.",
+      "ko": "모든 대시보드에서 데이터가 일관적인지 확인해야 해.",
+      "words": [
+        [
+          "need to ~",
+          "~해야 한다"
+        ],
+        [
+          "make sure (that) ~",
+          "~을 확실히 하다, 확인하다"
+        ],
+        [
+          "consistent",
+          "일관된, 일치하는"
+        ],
+        [
+          "across",
+          "~ 전체에 걸쳐"
+        ],
+        [
+          "dashboard",
+          "대시보드"
+        ]
+      ],
+      "verbs": [
+        {
+          "v": "need",
+          "past": "needed",
+          "present": "need / needs",
+          "pp": "needed"
+        },
+        {
+          "v": "make sure",
+          "past": "made sure",
+          "present": "make sure / makes sure",
+          "pp": "made sure"
+        },
+        {
+          "v": "be",
+          "past": "was / were",
+          "present": "am / is / are",
+          "pp": "been"
+        }
+      ],
+      "form": "3형식 · S + V + O (O = to부정사, 그 안에 that절)",
+      "parts": [
+        [
+          "We",
+          "S",
+          "주어"
+        ],
+        [
+          "need",
+          "V",
+          "동사"
+        ],
+        [
+          "to make sure",
+          "O",
+          "목적어 · to부정사(명사적 용법)"
+        ],
+        [
+          "the data is consistent across all dashboards",
+          "O",
+          "make sure의 목적어 · that 생략 명사절"
+        ]
+      ],
+      "literal": "우리는 / 필요하다 / 확실히 하는 것이 / 데이터가 일관되다는 것을 / 모든 대시보드에 걸쳐",
+      "grammar": [
+        {
+          "t": "need + to부정사 (명사적 용법)",
+          "d": "to make sure가 need의 목적어 '확실히 하는 것'. '~해야 한다'로 자연스럽게 해석해요."
+        },
+        {
+          "t": "make sure (that) + 주어 + 동사",
+          "d": "that이 생략된 명사절 the data is consistent가 목적어예요. 절 안은 S + V + C 2형식."
+        },
+        {
+          "t": "전치사 across",
+          "d": "'~ 전체에 걸쳐, 모든 ~에서'. consistent across = 여러 곳에서 똑같이 맞는다는 뜻이에요."
+        }
+      ],
+      "date": "2026-12-05"
+    },
+    {
+      "id": "s066",
+      "en": "I wasn't sure how to approach the problem at first.",
+      "ko": "처음에는 그 문제에 어떻게 접근해야 할지 확신이 없었어.",
+      "words": [
+        [
+          "be sure",
+          "확신하다"
+        ],
+        [
+          "how to ~",
+          "어떻게 ~할지, ~하는 방법"
+        ],
+        [
+          "approach",
+          "접근하다, 다루다"
+        ],
+        [
+          "at first",
+          "처음에는"
+        ]
+      ],
+      "verbs": [
+        {
+          "v": "be",
+          "past": "was / were",
+          "present": "am / is / are",
+          "pp": "been"
+        },
+        {
+          "v": "approach",
+          "past": "approached",
+          "present": "approach / approaches",
+          "pp": "approached"
+        }
+      ],
+      "form": "2형식 · S + V + C (+ 의문사 + to부정사)",
+      "parts": [
+        [
+          "I",
+          "S",
+          "주어"
+        ],
+        [
+          "wasn't",
+          "V",
+          "동사 · be동사 과거 부정"
+        ],
+        [
+          "sure",
+          "C",
+          "보어 · 형용사"
+        ],
+        [
+          "how to approach the problem",
+          "M",
+          "sure의 내용 · 의문사 + to부정사 (명사구)"
+        ],
+        [
+          "at first",
+          "M",
+          "수식어 · 시간"
+        ]
+      ],
+      "literal": "나는 / 확신하지 못했다 / 어떻게 그 문제에 접근할지 / 처음에는",
+      "grammar": [
+        {
+          "t": "의문사 + to부정사 = 명사구",
+          "d": "how to approach = '어떻게 접근해야 할지'. how I should approach로 바꿔 쓸 수 있어요. 비슷하게 what to do, where to start."
+        },
+        {
+          "t": "approach는 타동사",
+          "d": "approach the problem ✓ / ✗ approach to the problem (동사일 때 to 없음). 명사로 쓸 때만 an approach to ~."
+        },
+        {
+          "t": "at first vs first",
+          "d": "at first = (나중과 달리) 처음에는. first = 먼저, 첫째로. 나중에 바뀐 상황을 암시할 때 at first를 써요."
+        }
+      ],
+      "date": "2026-12-05"
+    },
+    {
+      "id": "s067",
+      "en": "The more I looked into it, the more questions I had.",
+      "ko": "자세히 알아볼수록 궁금한 점이 더 많아졌어.",
+      "words": [
+        [
+          "the 비교급 ~, the 비교급 ...",
+          "~할수록 더 ...하다"
+        ],
+        [
+          "look into",
+          "조사하다, 자세히 알아보다"
+        ],
+        [
+          "questions",
+          "의문, 궁금한 점"
+        ]
+      ],
+      "verbs": [
+        {
+          "v": "look into",
+          "past": "looked into",
+          "present": "look into / looks into",
+          "pp": "looked into"
+        },
+        {
+          "v": "have",
+          "past": "had",
+          "present": "have / has",
+          "pp": "had"
+        }
+      ],
+      "form": "비교 구문 · The 비교급 + S + V, the 비교급 + (O) + S + V",
+      "parts": [
+        [
+          "The more",
+          "M",
+          "수식어 · the + 비교급 (정도)"
+        ],
+        [
+          "I looked into it",
+          "S",
+          "주어 + 동사 + 목적어 (I / looked into / it)"
+        ],
+        [
+          "the more questions",
+          "O",
+          "목적어 · the + 비교급 + 명사 (앞으로 이동)"
+        ],
+        [
+          "I had",
+          "V",
+          "주어 + 동사"
+        ]
+      ],
+      "literal": "더 많이 / 내가 그걸 조사할수록 / 더 많은 질문을 / 나는 가졌다",
+      "grammar": [
+        {
+          "t": "the 비교급 ~, the 비교급 ... (비례 구문)",
+          "d": "'~하면 할수록 더 ...하다'. 각 절에서 비교급 부분을 앞으로 꺼내요: I looked into it more → The more I looked into it."
+        },
+        {
+          "t": "명사와 함께 쓸 때",
+          "d": "the more questions처럼 more + 명사를 한 덩어리로 앞에 둬요. ✗ The more I had questions."
+        },
+        {
+          "t": "구동사 look into",
+          "d": "'~ 속을 들여다보다' → 조사하다, 자세히 알아보다. 예) We'll look into the issue."
+        }
+      ],
+      "date": "2026-12-05"
+    },
+    {
+      "id": "s068",
+      "en": "I thought I had everything under control, but I was wrong.",
+      "ko": "모든 걸 잘 관리하고 있다고 생각했는데, 아니었어.",
+      "words": [
+        [
+          "have ~ under control",
+          "~을 잘 통제·관리하고 있다"
+        ],
+        [
+          "everything",
+          "모든 것"
+        ],
+        [
+          "wrong",
+          "틀린"
+        ]
+      ],
+      "verbs": [
+        {
+          "v": "think",
+          "past": "thought",
+          "present": "think / thinks",
+          "pp": "thought"
+        },
+        {
+          "v": "have",
+          "past": "had",
+          "present": "have / has",
+          "pp": "had"
+        },
+        {
+          "v": "be",
+          "past": "was / were",
+          "present": "am / is / are",
+          "pp": "been"
+        }
+      ],
+      "form": "3형식 (S + V + O) , but 2형식 (S + V + C) — O 안에 5형식",
+      "parts": [
+        [
+          "I",
+          "S",
+          "주어"
+        ],
+        [
+          "thought",
+          "V",
+          "동사 · 과거"
+        ],
+        [
+          "(that) I had everything under control",
+          "O",
+          "목적어 · that 생략 명사절 (5형식)"
+        ],
+        [
+          "but I was",
+          "S",
+          "but 뒤 주어 + 동사"
+        ],
+        [
+          "wrong",
+          "C",
+          "보어 · 형용사"
+        ]
+      ],
+      "literal": "나는 생각했다 / 내가 모든 것을 통제 아래 두고 있다고 / 하지만 나는 틀렸다",
+      "grammar": [
+        {
+          "t": "think (that) + 절",
+          "d": "that 생략 명사절이 thought의 목적어예요. 주절이 과거라 had로 시제 일치했어요."
+        },
+        {
+          "t": "5형식 have + 목적어 + 전치사구 보어",
+          "d": "I had everything under control: everything(O)이 under control(OC) 상태 → '모든 것을 통제 하에 두다'. 상황 관리가 잘 된다고 할 때 써요. 예) Don't worry, I have it under control."
+        },
+        {
+          "t": "I was wrong",
+          "d": "'내가 틀렸다' → 맥락상 '그게 아니었다'로 자연스럽게 해석해요."
+        }
+      ],
+      "date": "2026-12-05"
+    },
+    {
+      "id": "s069",
+      "en": "It might be worth discussing this with the team before moving forward.",
+      "ko": "다음 단계로 넘어가기 전에 이 문제를 팀과 논의해 볼 만할 것 같아.",
+      "words": [
+        [
+          "be worth ~ing",
+          "~할 가치가 있다, ~해 볼 만하다"
+        ],
+        [
+          "discuss",
+          "논의하다"
+        ],
+        [
+          "move forward",
+          "앞으로 나아가다, 진행하다"
+        ]
+      ],
+      "verbs": [
+        {
+          "v": "might",
+          "past": "might",
+          "present": "may → might",
+          "pp": "— (조동사)"
+        },
+        {
+          "v": "be",
+          "past": "was / were",
+          "present": "am / is / are",
+          "pp": "been"
+        },
+        {
+          "v": "discuss",
+          "past": "discussed",
+          "present": "discuss / discusses",
+          "pp": "discussed"
+        },
+        {
+          "v": "move",
+          "past": "moved",
+          "present": "move / moves",
+          "pp": "moved"
+        }
+      ],
+      "form": "2형식 · S + V + C (It = 가주어 / 상황의 it)",
+      "parts": [
+        [
+          "It",
+          "S",
+          "주어 · 가주어(동명사구를 가리킴)"
+        ],
+        [
+          "might be",
+          "V",
+          "동사 · 조동사 might + be"
+        ],
+        [
+          "worth discussing this with the team",
+          "C",
+          "보어 · worth + 동명사"
+        ],
+        [
+          "before moving forward",
+          "M",
+          "수식어 · 전치사 before + 동명사"
+        ]
+      ],
+      "literal": "(그것은) / ~일지도 모른다 / 이걸 팀과 논의할 가치가 있는 / 앞으로 나아가기 전에",
+      "grammar": [
+        {
+          "t": "be worth + 동명사",
+          "d": "worth는 전치사처럼 뒤에 동명사가 와요 → '~할 가치가 있다'. ✗ worth to discuss. It's worth ~ing는 '~해 볼 만하다'로 해석해요."
+        },
+        {
+          "t": "discuss는 타동사",
+          "d": "discuss this ✓ / ✗ discuss about this. 바로 목적어를 써요."
+        },
+        {
+          "t": "might = 조심스러운 추측·제안",
+          "d": "It might be ~ = '~일 수도 있다'. 제안을 부드럽게 할 때 써요. before moving은 before + 동명사(Day 5의 47번 문장과 같은 구조)."
+        }
+      ],
+      "date": "2026-12-05"
+    },
+    {
+      "id": "s070",
+      "en": "I managed to finish the task earlier than I had expected.",
+      "ko": "예상했던 것보다 일찍 그 업무를 마무리할 수 있었어.",
+      "words": [
+        [
+          "manage to ~",
+          "(어렵게) 간신히 ~해내다"
+        ],
+        [
+          "finish the task",
+          "업무를 끝내다"
+        ],
+        [
+          "earlier than expected",
+          "예상보다 일찍"
+        ]
+      ],
+      "verbs": [
+        {
+          "v": "manage",
+          "past": "managed",
+          "present": "manage / manages",
+          "pp": "managed"
+        },
+        {
+          "v": "finish",
+          "past": "finished",
+          "present": "finish / finishes",
+          "pp": "finished"
+        },
+        {
+          "v": "expect",
+          "past": "expected",
+          "present": "expect / expects",
+          "pp": "expected"
+        }
+      ],
+      "form": "3형식 · S + V + O (+ 비교 부사절)",
+      "parts": [
+        [
+          "I",
+          "S",
+          "주어"
+        ],
+        [
+          "managed",
+          "V",
+          "동사 · 과거"
+        ],
+        [
+          "to finish the task",
+          "O",
+          "목적어 · to부정사(명사적 용법)"
+        ],
+        [
+          "earlier than I had expected",
+          "M",
+          "수식어 · 비교급 부사 + than절(과거완료)"
+        ]
+      ],
+      "literal": "나는 / 해냈다 / 그 업무를 끝내는 것을 / 내가 예상했던 것보다 더 일찍",
+      "grammar": [
+        {
+          "t": "manage + to부정사 = (어떻게든) ~해내다",
+          "d": "could보다 '노력해서 결국 해냈다'는 뉘앙스가 강해요. ✗ managed finishing"
+        },
+        {
+          "t": "과거완료 had expected",
+          "d": "'예상한 것'(had expected)이 '끝낸 것'(managed, 과거)보다 먼저라서 과거완료를 썼어요. 회화에서는 than I expected도 자주 써요."
+        },
+        {
+          "t": "비교급 부사 earlier than ~",
+          "d": "early의 비교급 earlier가 동사(finish)를 꾸며요. than 뒤 절로 비교 대상을 말해요. 줄여서 earlier than expected."
+        }
+      ],
+      "date": "2026-12-05"
     }
   ],
 
