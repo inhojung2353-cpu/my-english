@@ -130,8 +130,11 @@ input[type=search]:focus { outline: 2px solid var(--primary); outline-offset: -1
 .word .ex .en { font-style: italic; }
 .word .ex .ko { font-size: 14px; color: var(--muted); }
 .word .note { margin-top: 10px; font-size: 13px; color: var(--muted); background: var(--surface-2); border-radius: 10px; padding: 8px 10px; }
-.hide-meaning .word .m, .hide-meaning .word .ex .ko { filter: blur(6px); transition: filter .2s; cursor: pointer; }
-.hide-meaning .word.peek .m, .hide-meaning .word.peek .ex .ko { filter: none; }
+/* 가리기: 한국어(hide-ko) / 영어(hide-en). 카드를 누르면(peek) 그 카드만 보여요 */
+.hide-ko .word, .hide-en .word { cursor: pointer; }
+.hide-ko .word:not(.peek) :is(.m, .vm, .ko),
+.hide-en .word:not(.peek) :is(.w, .vw, .ipa, .en, .note) { filter: blur(7px); user-select: none; -webkit-user-select: none; }
+.hide-en .word:not(.peek) .w { pointer-events: none; } /* 가려진 단어를 누르면 발음 대신 카드가 열리게 */
 
 /* ---------- scripts ---------- */
 .script-item h3 { margin: 0; font-size: 17px; letter-spacing: -.01em; }
@@ -394,11 +397,8 @@ input[type=search], textarea { background: var(--surface); }
 .reroll { width: 32px; height: 32px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); font-size: 15px; line-height: 1; cursor: pointer; display: grid; place-items: center; }
 .reroll:active { transform: rotate(-90deg) scale(.95); transition: transform .15s; }
 
-/* 홈 오늘의 단어: 뜻 가리기 (기본) */
-.home-tools { display: flex; align-items: center; gap: 8px; margin: -2px 2px 8px; }
-.hide-meaning .vrow.word { cursor: pointer; }
-.hide-meaning .vrow.word .vm, .hide-meaning .vrow.word .vex .ko { filter: blur(6px); transition: filter .2s; user-select: none; }
-.hide-meaning .vrow.word.peek .vm, .hide-meaning .vrow.word.peek .vex .ko { filter: none; user-select: auto; }
+/* 가리기 버튼 줄 */
+.home-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: -2px 2px 8px; }
 
 /* 품사: 한글 라벨 */
 .word-head .pos, .vhead .pos {
@@ -479,3 +479,5 @@ a.day-link { display: block; text-decoration: none; color: var(--primary); }
 .anal .anal-en { font-weight: 700; }
 .anal .anal-ko { font-size: 15px; font-weight: 600; line-height: 1.5; word-break: keep-all; }
 .section-title.row-between { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.voice-row { display: flex; align-items: center; gap: 8px; margin-top: 8px; }
+.voice-row select { flex: 1; min-width: 0; padding: 9px 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); color: inherit; font: inherit; font-size: 16px; }

@@ -22,31 +22,85 @@ const byDayDesc = (a, b) => (b.day || 0) - (a.day || 0) || byDateDesc(a, b);
 const latestDate = () => [...words, ...dialogs].map(x => x.date || '').sort().pop();
 
 /* ---------- 발음 듣기 ---------- */
-// 기기에 있는 미국 영어 목소리 중 자연스러운 것을 우선 선택
-let enVoice = null;
-function pickVoice() {
-  const vs = speechSynthesis.getVoices().filter(v => /^en[-_]US/i.test(v.lang));
-  enVoice = vs.find(v => /Samantha|Ava|Allison|Google US English|Aria|Jenny|Zira/i.test(v.name))
-    || vs.find(v => v.localService) || vs[0] || null;
-}
-if ('speechSynthesis' in window) {
-  pickVoice();
-  speechSynthesis.addEventListener?.('voiceschanged', pickVoice);
+// 기기에 있는 영어 목소리 중 자연스러운 것을 우선 선택. 홈 맨 아래 '읽어주는 목소리'에서 직접 고를 수도 있어요.
+// 목소리는 기기마다 달라서 my-english- 로 시작하지 않는 키에 저장해요 (기록 코드로 옮겨지지 않게)
+const VOICE_KEY = 'myeng-voice';
+const canSpeak = 'speechSynthesis' in window;
+// macOS·iOS의 장난감 목소리와 로봇 같은 목소리는 목록에서 빼요
+const ODD_VOICES = /^(Albert|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Wobble|Fred|Good News|Jester|Junior|Kathy|Organ|Superstar|Ralph|Trinoids|Whisper|Zarvox|Eddy|Flo|Grandma|Grandpa|Reed|Rocko|Sandy|Shelley)\b/i;
+// Aaron · Nicky는 Siri 계열 미국 목소리. 컴퓨터에서만 우선하고, 폰은 소리가 확실한 기본 목소리(Samantha 등)를 먼저 써요
+const onPhone = /iPhone|iPad|Android/i.test(navigator.userAgent) || navigator.maxTouchPoints > 1;
+const voiceScore = v => {
+  const n = `${v.name} ${v.voiceURI}`;
+  if (!onPhone && /^(Nicky|Aaron)\b/i.test(v.name)) return /^Nicky/i.test(v.name) ? 36 : 35;
+  return (/premium|프리미엄/i.test(n) ? 50 : /enhanced|고품질|고급|향상/i.test(n) ? 40 : /siri|natural|neural/i.test(n) ? 30 : 0)
+    + (/Ava|Zoe|Allison|Samantha|Aria|Jenny/i.test(n) ? 10 : /Google/i.test(n) ? 8 : 0)
+    + (/^en[-_]US/i.test(v.lang) ? 5 : 0) + (v.localService ? 1 : 0);
+};
+const enVoices = () => (canSpeak ? speechSynthesis.getVoices() : [])
+  .filter(v => /^en([-_]|$)/i.test(v.lang) && !ODD_VOICES.test(v.name)).sort((a, b) => voiceScore(b) - voiceScore(a));
+const savedVoice = () => { try { return localStorage.getItem(VOICE_KEY) || ''; } catch { return ''; } };
+// 목소리 목록은 늦게 채워지거나 바뀔 수 있어서 누를 때마다 다시 찾아요
+const pickVoice = () => { const vs = enVoices(); return vs.find(v => v.voiceURI === savedVoice()) || vs[0] || null; };
+if (canSpeak) {
+  speechSynthesis.getVoices();
+  speechSynthesis.addEventListener?.('voiceschanged', () => fillVoices());
 }
 
 let speakingBtn = null;
+let utter = null; // 재생 중에 지워지면 소리가 끊기는 기기가 있어서 붙잡아 둬요
+let speakTimer = 0;
 function speak(text, btn) {
-  if (!('speechSynthesis' in window)) return alert('이 브라우저는 발음 듣기를 지원하지 않아요.');
-  speechSynthesis.cancel();
+  if (!canSpeak) return alert('이 브라우저는 발음 듣기를 지원하지 않아요.');
+  clearTimeout(speakTimer);
   speakingBtn?.classList.remove('speaking');
-  const u = new SpeechSynthesisUtterance(text);
-  u.lang = 'en-US';
-  if (enVoice) u.voice = enVoice;
-  u.rate = 0.9;
   speakingBtn = btn || null;
   btn?.classList.add('speaking');
-  u.onend = u.onerror = () => btn?.classList.remove('speaking');
-  speechSynthesis.speak(u);
+  // 아이폰: 가능하면 '미디어 재생'으로 알려 줘요 (지원하는 기기만)
+  try { if (navigator.audioSession) navigator.audioSession.type = 'playback'; } catch {}
+
+  const start = useVoice => {
+    const u = utter = new SpeechSynthesisUtterance(text);
+    const voice = useVoice ? pickVoice() : null;
+    u.lang = voice ? voice.lang.replace('_', '-') : 'en-US';
+    if (voice) u.voice = voice;
+    u.rate = 0.9;
+    let started = false;
+    const done = () => { if (utter !== u) return; clearTimeout(speakTimer); btn?.classList.remove('speaking'); };
+    // 소리가 시작되지 않으면 기기 기본 목소리로 한 번 더, 그래도 안 되면 안내
+    const fail = () => {
+      if (utter !== u || started) return;
+      clearTimeout(speakTimer);
+      speechSynthesis.cancel();
+      if (useVoice) { speakTimer = setTimeout(() => start(false), 80); return; }
+      utter = null;
+      btn?.classList.remove('speaking');
+      toast('소리가 나오지 않아요. 무음 모드와 음량을 확인하고 앱을 완전히 껐다 켜 보세요');
+    };
+    u.onstart = () => { started = true; if (utter === u) clearTimeout(speakTimer); };
+    u.onend = done;
+    u.onerror = () => (started ? done() : fail());
+    speechSynthesis.resume(); // 앱이 뒤로 갔다 오면 멈춤 상태로 남는 경우가 있어요
+    speechSynthesis.speak(u);
+    // 시작 신호를 안 주는 기기도 있어서, 재생 중이라고 나오면 건드리지 않아요
+    speakTimer = setTimeout(() => { if (!speechSynthesis.speaking) fail(); }, 2500);
+  };
+
+  // 폰에서는 cancel() 직후의 speak()가 무시될 수 있어요. 재생 중일 때만 멈추고 잠깐 뒤에 시작해요
+  if (speechSynthesis.speaking || speechSynthesis.pending) {
+    utter = null;
+    speechSynthesis.cancel();
+    speakTimer = setTimeout(() => start(true), 80);
+  } else start(true);
+}
+
+// 홈 '읽어주는 목소리' 목록 채우기
+function fillVoices() {
+  const sel = $('#voice-pick'); if (!sel) return;
+  const vs = enVoices(), cur = pickVoice();
+  sel.innerHTML = vs.length
+    ? vs.map(v => `<option value="${esc(v.voiceURI)}" ${v === cur ? 'selected' : ''}>${esc(v.name)} (${esc(v.lang.replace('_', '-'))})</option>`).join('')
+    : '<option value="">기기 기본 목소리</option>';
 }
 document.addEventListener('click', e => {
   const b = e.target.closest('[data-speak]');
@@ -255,8 +309,8 @@ function renderHome(reroll = {}) {
 
     <div class="section-title">📚 오늘의 단어 <span class="title-right"><small>${todayLabel} · 외운 단어 복습</small>${tw.length ? `<button class="reroll" id="reroll-words" aria-label="다른 단어로 새로고침">🔄</button>` : ''}</span></div>
     ${tw.length ? `
-      <div class="home-tools"><button class="chip ${hideMeaning ? 'on' : ''}" id="home-hide">🙈 뜻 가리기</button><span class="muted small">${hideMeaning ? '단어를 누르면 뜻이 보여요' : ''}</span></div>
-      <div class="card vlist ${hideMeaning ? 'hide-meaning' : ''}" id="today-words">${tw.map(w => `
+      <div class="home-tools">${hideBtns()}<span class="muted small">단어를 누르면 보여요</span></div>
+      <div class="card vlist ${hideClass()}" id="today-words">${tw.map(w => `
       <div class="vrow word">
         <div class="vhead-row"><div class="vhead"><span class="vw">${esc(w.word)}</span>${w.ipa ? `<span class="ipa">${esc(w.ipa)}</span>` : ''}${w.pos ? `<span class="pos">${esc(posKo(w.pos))}</span>` : ''}</div>${speakBtn(w.word)}</div>
         <div class="vm">${esc(w.meaning)}</div>
@@ -319,6 +373,11 @@ function renderHome(reroll = {}) {
       <a class="more-link" href="#dialogs/mine">쓴 영작은 저장돼요 · 지난 영작 보기 ›</a>`
     : ''}
 
+    <details class="card sync-box">
+      <summary>🔊 읽어주는 목소리</summary>
+      <p class="muted small">이 기기에 있는 영어 목소리 중에서 골라요. 기기마다 따로 저장돼요.</p>
+      <div class="voice-row"><select id="voice-pick" aria-label="영어 목소리"></select><button class="chip" id="voice-test">들어보기</button></div>
+    </details>
     <details class="card sync-box">
       <summary>📲 앱 ↔ 웹 기록 맞추기</summary>
       <p class="muted small">홈 화면 앱과 웹 브라우저는 기록(✓ 외운 단어, 일기, 영작)이 따로 저장돼요. 최신 기록이 있는 쪽에서 <b>코드 복사</b>를 누르고, 다른 쪽에서 붙여 넣은 뒤 <b>가져오기</b>를 누르세요.</p>
@@ -386,15 +445,18 @@ function renderHome(reroll = {}) {
     });
   }
 
-  // 오늘의 단어: 뜻 가리기 / 눌러서 보기
+  // 오늘의 단어: 영어/한국어 가리기, 눌러서 보기
   const twBox = $('#today-words');
-  if (twBox) {
-    $('#home-hide').onclick = () => { hideMeaning = !hideMeaning; renderHome(); };
-    twBox.addEventListener('click', e => {
-      const row = e.target.closest('.word');
-      if (row && hideMeaning && !e.target.closest('[data-speak]')) row.classList.toggle('peek');
-    });
-  }
+  if (twBox) { bindPeek(twBox); bindHide($('.home-tools'), twBox); }
+
+  // 읽어주는 목소리 고르기
+  fillVoices();
+  const VOICE_SAMPLE = "Hi! Let's practice English together today.";
+  $('#voice-pick')?.addEventListener('change', e => {
+    try { localStorage.setItem(VOICE_KEY, e.target.value); } catch {}
+    speak(VOICE_SAMPLE);
+  });
+  $('#voice-test')?.addEventListener('click', () => speak(VOICE_SAMPLE));
 
   // 오늘의 문장: 눌러서 영어 보기
   const sents = $('#sents');
@@ -418,7 +480,22 @@ function renderHome(reroll = {}) {
 
 /* ---------- 단어 ---------- */
 let wordQuery = '';
-let hideMeaning = true; // 뜻 가리기가 기본. 홈과 단어 탭이 같은 설정을 써요
+// 가리기: 'ko' 한국어(기본) · 'en' 영어 · '' 둘 다 보기. 홈과 단어 탭이 같은 설정을 써요
+let hideMode = 'ko';
+const hideClass = () => (hideMode ? `hide-${hideMode}` : '');
+const hideBtns = () => [['en', '영어 가리기'], ['ko', '한국어 가리기']]
+  .map(([m, label]) => `<button class="chip hide-btn ${hideMode === m ? 'on' : ''}" data-hide="${m}" aria-pressed="${hideMode === m}">🙈 ${label}</button>`).join('');
+// 하나를 켜면 다른 하나는 꺼지고, 켜진 버튼을 다시 누르면 둘 다 보여요
+function bindHide(box, list) {
+  box.addEventListener('click', e => {
+    const btn = e.target.closest('.hide-btn'); if (!btn) return;
+    hideMode = hideMode === btn.dataset.hide ? '' : btn.dataset.hide;
+    $$('.hide-btn', box).forEach(b => { const on = b.dataset.hide === hideMode; b.classList.toggle('on', on); b.setAttribute('aria-pressed', String(on)); });
+    list.classList.toggle('hide-ko', hideMode === 'ko');
+    list.classList.toggle('hide-en', hideMode === 'en');
+    $$('.word.peek', list).forEach(x => x.classList.remove('peek'));
+  });
+}
 
 const PREFS_KEY = 'my-english-prefs';
 const readJSON = (k, fallback) => { try { return JSON.parse(localStorage.getItem(k)) ?? fallback; } catch { return fallback; } };
@@ -461,11 +538,11 @@ function wordCard(w) {
     </article>`;
 }
 
-// 뜻 가리기 상태에서 카드를 누르면 그 카드만 보기
+// 가리기 상태에서 카드를 누르면 그 카드만 보기
 function bindPeek(list) {
   list.addEventListener('click', e => {
     const card = e.target.closest('.word');
-    if (card && hideMeaning && !e.target.closest('[data-speak]')) card.classList.toggle('peek');
+    if (card && hideMode && !e.target.closest('[data-speak]')) card.classList.toggle('peek');
   });
 }
 
@@ -523,9 +600,10 @@ function renderWordDay(days, dayNo) {
   view.innerHTML = `
     <div class="row-between" style="margin:2px 4px 10px">
       <span class="muted small">${d.items.length}단어${d.items.length < WORDS_PER_DAY ? ` · 채우는 중 ${d.items.length}/${WORDS_PER_DAY}` : ''}</span>
-      <span class="spk-top-btns">${dayCheckBtn(d.day, wordsDone().has(d.day))}<button class="chip ${hideMeaning ? 'on' : ''}" id="hide">🙈 뜻 가리기</button></span>
+      <span class="spk-top-btns">${dayCheckBtn(d.day, wordsDone().has(d.day))}</span>
     </div>
-    <div id="list" class="${hideMeaning ? 'hide-meaning' : ''}">${d.items.map(wordCard).join('')}</div>
+    <div class="home-tools" id="hide-tools">${hideBtns()}</div>
+    <div id="list" class="${hideClass()}">${d.items.map(wordCard).join('')}</div>
     <div class="pager">
       ${prev ? `<a class="card" href="#words/${prev.day}"><span class="muted small">‹ 이전</span><b>Day ${prev.day}</b></a>` : '<span></span>'}
       ${next ? `<a class="card right" href="#words/${next.day}"><span class="muted small">다음 ›</span><b>Day ${next.day}</b></a>` : '<span></span>'}
@@ -538,12 +616,7 @@ function renderWordDay(days, dayNo) {
     btn.classList.toggle('on', on); btn.setAttribute('aria-pressed', String(on));
     toast(on ? `Day ${d.day}를 외웠어요! 홈에서 복습할 수 있어요` : `Day ${d.day} 체크를 풀었어요`);
   });
-  $('#hide').addEventListener('click', e => {
-    hideMeaning = !hideMeaning;
-    e.currentTarget.classList.toggle('on', hideMeaning);
-    list.classList.toggle('hide-meaning', hideMeaning);
-    $$('.word.peek', list).forEach(x => x.classList.remove('peek'));
-  });
+  bindHide($('#hide-tools'), list);
 }
 
 /* ---------- 스피킹 ----------
